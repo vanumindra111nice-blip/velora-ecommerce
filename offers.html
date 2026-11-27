@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Today's Special Offers &amp; Kits — VELORA</title>
+  <meta name="description" content="Timed archive markdowns, curated multi-category kits, and VIP coupon vault offers from VELORA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-body">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <p class="announcement-text">VELORA Studio Dispatches &middot; Complimentary Express Shipping on orders over $150</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button class="icon-btn hamburger-btn" id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="index.html" class="site-logo-link" aria-label="VELORA Home">
+          <span class="site-logo-orbit" aria-hidden="true">
+            <img src="images/velora-logo-header.png" alt="VELORA Logo" class="site-logo-img" width="54" height="54">
+          </span>
+          <span class="site-logo-wordmark">
+            <span class="site-logo-title">VELORA<span class="site-logo-dot" aria-hidden="true"></span></span>
+            <span class="site-logo-sub">ATELIER</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="primary-nav" aria-label="Primary Categories">
+        <ul class="nav-list">
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="shop.html?category=Footwear" class="nav-link">Footwear</a></li>
+          <li><a href="shop.html?category=Watches" class="nav-link">Watches</a></li>
+          <li><a href="shop.html?category=Apparel" class="nav-link">Apparel</a></li>
+          <li><a href="shop.html?category=Audio" class="nav-link">Audio</a></li>
+          <li><a href="offers.html" class="nav-link nav-link-deals">Today's Offers</a></li>
+          <li><a href="about-craft.html" class="nav-link">Craft</a></li>
+          <li><a href="support-faq.html" class="nav-link">Support</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-form" id="header-search-form" role="search">
+          <label for="header-search-input" class="visually-hidden">Search products</label>
+          <span class="search-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="search" id="header-search-input" class="search-input" placeholder="Search footwear, watches, audio..." autocomplete="off">
+          <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Clear search" hidden>&times;</button>
+        </form>
+
+        <button type="button" class="header-welcome-btn" data-open-welcome aria-label="Reopen welcome gift">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 12v10H4V12"></path>
+            <path d="M2 7h20v5H2z"></path>
+            <path d="M12 22V7"></path>
+            <path d="M12 7H7.5a2.5 2.5 0 1 1 2.5-2.5V7Z"></path>
+            <path d="M12 7h4.5a2.5 2.5 0 1 0-2.5-2.5V7Z"></path>
+          </svg>
+        </button>
+        <button type="button" class="header-spin-btn" data-open-wheel>
+          <img src="images/spin-wheel-badge.png" alt="Spin and Win" class="spin-trigger-icon" width="22" height="22">
+          <span>Spin &amp; Win</span>
+        </button>
+
+        <button class="icon-btn account-btn" id="account-open-btn" type="button" aria-label="Account and orders">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button class="cart-trigger-btn" id="cart-open-btn" type="button" aria-label="Open shopping cart" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="cart-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="subpage-main">
+    <section class="subpage-hero">
+      <div class="subpage-hero-inner">
+        <div class="subpage-hero-copy-col">
+          <nav class="subpage-breadcrumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Today's Offers</span>
+          </nav>
+          <h1 class="subpage-hero-title">Timed Archive Offers &amp; Studio Kits</h1>
+          <p class="subpage-hero-copy">24-hour capsule markdowns, Spin &amp; Win reward codes, and bundled VELORA hardware pairings.</p>
+          <div class="subpage-hero-meta">
+            <div class="deal-countdown" id="deal-countdown" aria-label="Flash offer countdown">
+              <span class="countdown-label">ENDS IN</span>
+              <span class="countdown-digits"><strong id="deal-hours">06</strong>h : <strong id="deal-minutes">42</strong>m : <strong id="deal-seconds">19</strong>s</span>
+            </div>
+            <button type="button" class="btn-crimson" data-open-wheel>Spin &amp; Win Extra Reward</button>
+          </div>
+        </div>
+        <div class="subpage-hero-visual">
+          <div class="subpage-hero-halo">
+            <img src="images/hero-shoe-red.png" alt="Crimson Archive Offer" class="subpage-hero-img" width="176" height="176">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="subpage-container">
+      <section id="special-offers" aria-label="Flash Deals">
+        <div class="section-header-row">
+          <div>
+            <span class="section-eyebrow">ACTIVE DROPS</span>
+            <h2 class="section-title">Studio Flash Pricing</h2>
+          </div>
+          <a href="shop.html?filter=offers" class="btn-outline-dark">Filter Sale in Shop &rarr;</a>
+        </div>
+
+        <div class="offers-filter-tabs" role="group" aria-label="Filter offers by promotion type">
+          <button type="button" class="offers-filter-tab is-active" data-offer-filter="all" aria-pressed="true">All Flash Deals</button>
+          <button type="button" class="offers-filter-tab" data-offer-filter="max30" aria-pressed="false">Up to 30% Off</button>
+          <button type="button" class="offers-filter-tab" data-offer-filter="bundles" aria-pressed="false">Bundle Sets</button>
+          <button type="button" class="offers-filter-tab" data-offer-filter="lastchance" aria-pressed="false">Last Chance Stock</button>
+        </div>
+
+        <div class="offers-frame">
+          <div class="offers-grid" id="offers-flash-grid">
+            <article class="offer-card offer-tone-ivory" data-product-id="hero-aether-iridescent" data-sale-price="168" data-original-price="240">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-1.png">
+                <source src="videos/offer-motion-1.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-1.png" alt="Aether Runner in lavender" class="offer-fallback-img" width="240" height="240">
+              <span class="offer-ribbon">30% OFF</span>
+              <span class="offer-stock">Only 4 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Aether Runner 01</h3><div class="offer-prices"><strong>$168.00</strong><s>$240.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-crimson" data-product-id="hero-aether-crimson" data-sale-price="180" data-original-price="255">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-2.png">
+                <source src="videos/offer-motion-2.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-2.png" alt="Aether Runner in crimson" class="offer-fallback-img" width="240" height="240">
+              <span class="offer-ribbon">TODAY ONLY</span>
+              <span class="offer-stock">Only 3 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Crimson Aether</h3><div class="offer-prices"><strong>$180.00</strong><s>$255.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-slate" data-product-id="hero-watch-steel" data-sale-price="174" data-original-price="249">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-3.png">
+                <source src="videos/offer-motion-3.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-3.png" alt="Chrono Field watch" class="offer-fallback-img" width="240" height="240">
+              <span class="offer-ribbon">SAVE $75</span>
+              <span class="offer-stock">Only 6 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Chrono Field 38</h3><div class="offer-prices"><strong>$174.00</strong><s>$249.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-blush" data-product-id="hero-headphones-titanium" data-sale-price="149" data-original-price="199">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-4.png">
+                <source src="videos/offer-motion-4.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-4.png" alt="Studio Reference headphones" class="offer-fallback-img" width="240" height="240">
+              <span class="offer-ribbon">25% OFF</span>
+              <span class="offer-stock">Only 5 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Studio Reference Cans</h3><div class="offer-prices"><strong>$149.00</strong><s>$199.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-ice" data-product-id="hero-apparel-sand" data-sale-price="165" data-original-price="235">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-5.png">
+                <source src="videos/offer-motion-5.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-5.png" alt="Everyday overshirt in stone" class="offer-fallback-img" width="240" height="240">
+              <span class="offer-ribbon">TODAY ONLY</span>
+              <span class="offer-stock">Only 7 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Everyday Overshirt</h3><div class="offer-prices"><strong>$165.00</strong><s>$235.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-sand" data-product-id="p-handheld-01" data-sale-price="132" data-original-price="189">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-6.png">
+                <source src="videos/offer-motion-6.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-6.png" alt="Pocket Console M1" class="offer-fallback-img" width="240" height="240">
+              <span class="offer-ribbon">SAVE $57</span>
+              <span class="offer-stock">Only 2 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Pocket Console M1</h3><div class="offer-prices"><strong>$132.00</strong><s>$189.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="offers-coupon-banner" aria-label="VIP coupon vault">
+        <span class="section-eyebrow">ONE-CLICK REWARD VAULT</span>
+        <h2 class="section-title">Stackable Atelier Reward Codes</h2>
+        <div class="offers-coupon-cards">
+          <div class="offers-coupon-ticket">
+            <code>WELCOME15</code>
+            <span>15% Off Storewide First Order</span>
+            <button type="button" class="btn-crimson" data-offer-coupon="WELCOME15">Apply to Bag</button>
+          </div>
+          <div class="offers-coupon-ticket">
+            <code>CRIMSON25</code>
+            <span>25% Off Crimson &amp; Signature Drops</span>
+            <button type="button" class="btn-crimson" data-offer-coupon="CRIMSON25">Apply to Bag</button>
+          </div>
+          <div class="offers-coupon-ticket">
+            <code>ATELIER20</code>
+            <span>$20 Instant Bundle Credit</span>
+            <button type="button" class="btn-crimson" data-offer-coupon="ATELIER20">Apply to Bag</button>
+          </div>
+          <div class="offers-coupon-ticket">
+            <code>FREESHIP</code>
+            <span>Complimentary Express Courier</span>
+            <button type="button" class="btn-crimson" data-offer-coupon="FREESHIP">Apply to Bag</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="acc-section-block" id="offers-bundles-section" aria-label="Curated Multi-Category Bundles">
+        <span class="section-eyebrow">STUDIO BUNDLES</span>
+        <h2 class="section-title">Paired Kits + $20 ATELIER20 Credit</h2>
+        <div class="offers-bundles-grid" id="offers-bundle-grid">
+          <article class="offer-bundle-card">
+            <div class="offer-bundle-thumbs">
+              <img src="images/hero-shoe-lavender.png" alt="Aether Runner 01" width="84" height="84">
+              <img src="images/hero-watch-silver.png" alt="Chrono Field Watch" width="84" height="84">
+            </div>
+            <h3>Transit Capsule: Aether Runner + Chrono 38mm</h3>
+            <p class="qv-description">Iridescent Runner 01 paired with our bead-blasted 38mm Swiss automatic field watch plus instant ATELIER20 savings.</p>
+            <button type="button" class="btn-crimson" data-add-bundle="hero-aether-iridescent,hero-watch-steel">Add Capsule to Bag &amp; Apply $20 Off</button>
+          </article>
+
+          <article class="offer-bundle-card">
+            <div class="offer-bundle-thumbs">
+              <img src="images/hero-headphones-violet.png" alt="Studio Reference Cans" width="84" height="84">
+              <img src="images/hero-apparel-stone.png" alt="Everyday Overshirt" width="84" height="84">
+            </div>
+            <h3>Workspace Ritual: Planar Audio + Stone Overshirt</h3>
+            <p class="qv-description">Planar wireless headphones combined with our 290 GSM washed cotton overshirt and ATELIER20 discount applied automatically.</p>
+            <button type="button" class="btn-crimson" data-add-bundle="hero-headphones-titanium,hero-apparel-sand">Add Ritual Kit to Bag &amp; Apply $20 Off</button>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-spotlight-band">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-logo-lockup" aria-label="VELORA Home">
+            <span class="site-logo-orbit footer-logo-orbit" aria-hidden="true">
+              <img src="images/velora-logo-footer.png" alt="VELORA Footer Logo" class="footer-logo-img" width="54" height="54">
+            </span>
+            <span class="footer-logo-divider" aria-hidden="true"></span>
+            <span class="footer-logo-text">
+              <strong class="footer-logo-title">VELORA<span class="footer-logo-dot" aria-hidden="true"></span></strong>
+              <small class="footer-logo-sub">VELORA &bull; STUDIO EDITION</small>
+            </span>
+          </a>
+          <p class="footer-summary">
+            Multi-category lavender-atelier storefront crafting sculpted footwear, chronograph watches, technical apparel, and wireless studio audio.
+          </p>
+        </div>
+
+        <div class="footer-newsletter-col">
+          <h3 class="footer-heading">VIP Newsletter &amp; Early Access</h3>
+          <p class="footer-newsletter-copy">Unlock 15% off your first studio order plus early serialized drop alerts.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label for="newsletter-email" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletter-email" class="newsletter-input" placeholder="you@domain.com" required>
+            <button type="submit" class="newsletter-btn">Join &amp; Get 15% Off</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletter-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Shop Categories</h3>
+          <ul class="footer-list">
+            <li><a href="shop.html?category=Footwear" class="footer-link">Footwear</a></li>
+            <li><a href="shop.html?category=Watches" class="footer-link">Chronograph Watches</a></li>
+            <li><a href="shop.html?category=Apparel" class="footer-link">Apparel &amp; Outerwear</a></li>
+            <li><a href="shop.html?category=Audio" class="footer-link">Studio Audio</a></li>
+            <li><a href="offers.html" class="footer-link">Today's Offers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Customer Concierge</h3>
+          <ul class="footer-list">
+            <li><a href="support-faq.html" class="footer-link">Shipping &amp; Delivery</a></li>
+            <li><a href="support-faq.html" class="footer-link">Returns &amp; Size Swaps</a></li>
+            <li><a href="support-faq.html#size-guides" class="footer-link">Sizing &amp; Fit Guide</a></li>
+            <li><a href="support-faq.html#contact-concierge" class="footer-link">24/7 Studio Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Brand &amp; Craft</h3>
+          <ul class="footer-list">
+            <li><a href="shop.html" class="footer-link">Explore the Collection</a></li>
+            <li><a href="about-craft.html" class="footer-link">About the Studio</a></li>
+            <li><a href="wishlist-account.html" class="footer-link">Wishlist &amp; Account</a></li>
+            <li><a href="cart-checkout.html" class="footer-link">Full Bag &amp; Checkout</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Quick Actions</h3>
+          <ul class="footer-list">
+            <li><a href="offers.html" class="footer-link">Flash Deals &amp; Kits</a></li>
+            <li><button type="button" class="footer-link footer-feedback-link" data-open-welcome>Welcome Gift (WELCOME15)</button></li>
+            <li><button type="button" class="footer-link footer-feedback-link" data-open-wheel>Spin &amp; Win Wheel</button></li>
+            <li><button type="button" class="footer-link footer-feedback-link" id="exit-thanks-open">Leave Feedback / Thank You</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">&copy; 2026 VELORA Studio Goods Inc. All rights reserved.</p>
+        <div class="payment-badges" aria-label="Accepted payment methods">
+          <span class="payment-pill">VISA</span>
+          <span class="payment-pill">MASTERCARD</span>
+          <span class="payment-pill">AMEX</span>
+          <span class="payment-pill">APPLE PAY</span>
+          <span class="payment-pill">SHOP PAY</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-title">Menu</span>
+      <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile Categories">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="shop.html" class="mobile-nav-link">Shop All</a>
+      <a href="shop.html?category=Footwear" class="mobile-nav-link">Footwear</a>
+      <a href="shop.html?category=Watches" class="mobile-nav-link">Watches</a>
+      <a href="shop.html?category=Apparel" class="mobile-nav-link">Apparel</a>
+      <a href="shop.html?category=Audio" class="mobile-nav-link">Audio</a>
+      <a href="offers.html" class="mobile-nav-link mobile-nav-link-deals">Today's Offers</a>
+      <a href="cart-checkout.html" class="mobile-nav-link">Bag &amp; Checkout</a>
+      <a href="wishlist-account.html" class="mobile-nav-link">Wishlist &amp; Account</a>
+      <a href="about-craft.html" class="mobile-nav-link">Studio Craft</a>
+      <a href="support-faq.html" class="mobile-nav-link">Concierge &amp; FAQ</a>
+      <button type="button" class="mobile-nav-link mobile-welcome-link" data-open-welcome>Welcome Gift</button>
+      <button type="button" class="mobile-nav-link mobile-spin-link" data-open-wheel>
+        <img src="images/spin-wheel-badge.png" alt="" class="spin-trigger-icon" width="20" height="20">
+        <span>Spin &amp; Win</span>
+      </button>
+    </nav>
+  </aside>
+
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="cart-drawer-title">Your Bag (<span id="cart-drawer-count">0</span>)</h2>
+      <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Close shopping cart">&times;</button>
+    </div>
+
+    <div class="shipping-meter" id="shipping-meter">
+      <p class="shipping-meter-text" id="shipping-meter-text">Add $150.00 more for Free Express Shipping</p>
+      <div class="shipping-track">
+        <div class="shipping-fill" id="shipping-fill"></div>
+      </div>
+    </div>
+
+    <div class="cart-items-body" id="cart-items-body"></div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-coupon-vault">
+        <div class="coupon-vault-header">
+          <h3 class="coupon-vault-title">Available Coupons</h3>
+          <button type="button" class="coupon-clear-btn" id="coupon-clear-btn" hidden>Remove Active</button>
+        </div>
+        <div class="saved-coupons" id="saved-coupons" aria-label="Available coupons"></div>
+        <form class="cart-coupon-form" id="cart-coupon-form">
+          <label class="visually-hidden" for="cart-coupon-input">Enter coupon code</label>
+          <input class="cart-coupon-input" id="cart-coupon-input" type="text" placeholder="Enter coupon code" autocomplete="off">
+          <button class="cart-coupon-apply" type="submit">Apply</button>
+        </form>
+        <p class="coupon-feedback" id="coupon-feedback" aria-live="polite"></p>
+      </div>
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">$0.00</strong>
+      </div>
+      <div class="cart-summary-row cart-discount-row" id="cart-discount-row">
+        <span id="cart-discount-label">Savings</span>
+        <strong id="cart-discount-value">$0.00</strong>
+      </div>
+      <div class="cart-summary-row cart-summary-muted">
+        <span>Shipping</span>
+        <span id="cart-shipping-label">Calculated at checkout</span>
+      </div>
+      <div class="cart-summary-row cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0.00</strong>
+      </div>
+      <button type="button" class="btn-crimson btn-full" id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="account-modal" role="dialog" aria-modal="true" aria-labelledby="account-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-compact">
+      <button type="button" class="modal-close-btn" id="account-close-btn" aria-label="Close account modal">&times;</button>
+      <span class="section-eyebrow">VELORA ID</span>
+      <h2 class="qv-title" id="account-modal-title">Member &amp; Concierge Access</h2>
+      <p class="account-copy">Sign in to manage saved drops, track serialized dispatches, or message a VELORA specialist.</p>
+      <form class="account-form" id="account-form">
+        <label for="account-email" class="field-label">Email</label>
+        <input type="email" id="account-email" class="field-input" placeholder="alex@velora.studio" required>
+        <label for="account-order" class="field-label">Order ID (Optional)</label>
+        <input type="text" id="account-order" class="field-input" placeholder="VLR-84920">
+        <button type="submit" class="btn-crimson btn-full">Continue</button>
+      </form>
+      <p class="account-feedback" id="account-feedback" aria-live="polite"></p>
+      <a href="wishlist-account.html" class="qv-detail-link">Open Wishlist &amp; Orders Portal &rarr;</a>
+    </div>
+  </div>
+
+  <button type="button" class="floating-spin-trigger" data-open-wheel aria-label="Spin the Wheel and Win a Reward">
+    <img src="images/spin-wheel-badge.png" alt="Spin the Wheel" class="floating-spin-img" width="76" height="76">
+    <span class="floating-spin-pill">SPIN</span>
+  </button>
+
+  <section class="reward-backdrop" id="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-title" hidden>
+    <div class="welcome-card">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close welcome message">&times;</button>
+      <div class="welcome-art" aria-hidden="true">
+        <img src="images/spin-wheel-banner.png" alt="" class="welcome-banner-img" width="400" height="480">
+      </div>
+      <div class="welcome-copy">
+        <span class="section-eyebrow">A NOTE FROM THE VELORA ATELIER</span>
+        <h2 id="welcome-title">Welcome to VELORA — Crafted for Your Everyday</h2>
+        <p>We're glad you're here. Find considered pieces for everyday rituals, made to be kept close and worn often.</p>
+        <div class="welcome-coupon-pill"><span>FIRST VISIT GIFT</span><strong>WELCOME15</strong><b>15% OFF</b></div>
+        <button type="button" class="btn-crimson btn-full" id="welcome-copy-apply">Copy &amp; Apply to Cart</button>
+        <button type="button" class="welcome-spin-link" id="welcome-spin-btn">
+          <img src="images/spin-wheel-badge.png" alt="" class="spin-trigger-icon" width="20" height="20">
+          <span>Spin for Bonus Reward</span>
+        </button>
+        <button type="button" class="welcome-explore-btn" id="welcome-explore-btn">Start Exploring</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="reward-backdrop" id="wheel-modal" role="dialog" aria-modal="true" aria-labelledby="wheel-title" hidden>
+    <div class="reward-dialog wheel-dialog">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close Spin and Win">&times;</button>
+      <div class="wheel-confetti" id="wheel-confetti" aria-hidden="true"></div>
+
+      <div class="wheel-step wheel-step-spin" id="wheel-step-spin">
+        <span class="section-eyebrow">A LITTLE EXTRA, JUST FOR YOU</span>
+        <h2 id="wheel-title">Spin the Wheel &amp; Unlock Your Reward!</h2>
+        <p class="reward-dialog-copy">Tap the center button to spin for an instant storewide coupon code.</p>
+        <div class="wheel-stage">
+          <span class="wheel-pointer" aria-hidden="true"></span>
+          <div class="prize-wheel" id="prize-wheel" role="img" aria-label="Eight-slice coupon prize wheel">
+            <span class="wheel-segment-label" style="--slice-angle: 22.5deg">10% OFF</span>
+            <span class="wheel-segment-label" style="--slice-angle: 67.5deg">FREE SHIP</span>
+            <span class="wheel-segment-label" style="--slice-angle: 112.5deg">25% OFF</span>
+            <span class="wheel-segment-label" style="--slice-angle: 157.5deg">$20 CREDIT</span>
+            <span class="wheel-segment-label" style="--slice-angle: 202.5deg">15% OFF</span>
+            <span class="wheel-segment-label" style="--slice-angle: 247.5deg">MYSTERY GIFT</span>
+            <span class="wheel-segment-label" style="--slice-angle: 292.5deg">30% VIP</span>
+            <span class="wheel-segment-label" style="--slice-angle: 337.5deg">RETURNS+</span>
+          </div>
+          <button type="button" class="wheel-center-spin" id="wheel-spin-btn">SPIN NOW</button>
+        </div>
+      </div>
+
+      <div class="wheel-step wheel-step-win" id="wheel-step-win" aria-live="polite" hidden>
+        <img src="images/coupon-gift-box.png" alt="Reward Unlocked" class="wheel-win-gift-img" width="96" height="96">
+        <p class="wheel-result-label">REWARD UNLOCKED</p>
+        <h2 class="wheel-win-title">Congratulations! &#127881;</h2>
+        <p class="wheel-win-subtitle" id="wheel-result-title">You unlocked 25% OFF Crimson &amp; Signature Drops!</p>
+        <div class="wheel-coupon-ticket">
+          <span class="wheel-ticket-label">YOUR EXCLUSIVE CODE</span>
+          <code id="wheel-result-code">CRIMSON25</code>
+        </div>
+        <div class="wheel-win-actions">
+          <button type="button" class="btn-outline-dark" id="wheel-copy-btn">Copy Code</button>
+          <button type="button" class="btn-crimson" id="wheel-apply-shop-btn">Apply Coupon &amp; Shop Now</button>
+        </div>
+        <button type="button" class="wheel-spin-again-btn" id="wheel-spin-again-btn">Spin the Wheel Again</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="reward-backdrop" id="exit-thanks-modal" role="dialog" aria-modal="true" aria-labelledby="exit-thanks-title" hidden>
+    <div class="reward-dialog exit-thanks-dialog">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close thank-you message">&times;</button>
+      <span class="section-eyebrow">UNTIL NEXT TIME</span>
+      <h2 id="exit-thanks-title">Thank You for Visiting Us Today</h2>
+      <p class="reward-dialog-copy">Thanks for exploring the collection. Your unlocked reward will be here when you're ready.</p>
+      <div class="exit-coupon-reminder" id="exit-coupon-reminder">Your saved reward: <strong id="exit-coupon-code">WELCOME15</strong></div>
+      <fieldset class="visit-rating">
+        <legend>How was your visit?</legend>
+        <div class="visit-rating-options">
+          <button type="button" data-exit-rating="Loved It">Loved It</button>
+          <button type="button" data-exit-rating="Great Designs">Great Designs</button>
+          <button type="button" data-exit-rating="Will Return">Will Return</button>
+        </div>
+      </fieldset>
+      <p class="exit-rating-feedback" id="exit-rating-feedback" aria-live="polite"></p>
+      <button type="button" class="btn-crimson btn-full" id="exit-continue-btn">Continue Shopping</button>
+    </div>
+  </section>
+
+  <div class="modal-backdrop flash-deal-backdrop" id="flash-deal-modal" role="dialog" aria-modal="true" aria-labelledby="fd-title" hidden>
+    <div class="modal-dialog flash-deal-dialog">
+      <button type="button" class="modal-close-btn" id="fd-close-btn" aria-label="Close flash deal popup">&times;</button>
+      <div class="fd-grid">
+        <div class="fd-media-stage is-video-fallback" id="fd-media-stage">
+          <span class="fd-timer-pill" id="fd-timer-pill">ENDS IN: 06h : 42m : 19s</span>
+          <video class="fd-video" id="fd-video" autoplay muted loop playsinline poster="images/offer-item-1.png">
+            <source id="fd-video-source" src="videos/offer-motion-1.mp4" type="video/mp4">
+          </video>
+          <img src="images/offer-item-1.png" alt="Flash Deal Object" class="fd-fallback-img" id="fd-fallback-img" width="280" height="280">
+        </div>
+        <div class="qv-details">
+          <span class="qv-category" id="fd-category">Footwear</span>
+          <h2 class="qv-title" id="fd-title">Aether Runner 01</h2>
+          <div class="qv-rating-row">
+            <span class="star-rating" id="fd-stars" aria-hidden="true"></span>
+            <span class="qv-reviews" id="fd-reviews"></span>
+          </div>
+          <div class="qv-price-row">
+            <span class="qv-price" id="fd-price">$168.00</span>
+            <span class="qv-mrp" id="fd-mrp">$240.00</span>
+          </div>
+          <div class="fd-stock-meter" id="fd-stock">Only 4 Left at This Flash Price</div>
+          <div class="fd-option-pills" id="fd-options" role="group" aria-label="Size or colorway selection"></div>
+          <div class="qv-actions-stack">
+            <button type="button" class="btn-crimson btn-full" id="fd-claim-btn">Claim Flash Deal &amp; Add to Cart</button>
+            <a href="product-detail.html" class="qv-detail-link" id="fd-detail-link">View Full Product Details &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/app.js" defer></script>
+  <script src="js/inner-pages.js" defer></script>
+</body>
+</html>

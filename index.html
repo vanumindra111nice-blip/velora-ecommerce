@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA — Studio Objects &amp; Everyday Craft</title>
+  <meta name="description" content="VELORA is a multi-category physical-product storefront styled in a refined lavender and soft violet aesthetic featuring sculpted footwear, chronograph watches, apparel, and wireless studio audio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-body">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <p class="announcement-text">VELORA Studio Dispatches &middot; Complimentary Express Shipping on orders over $150</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button class="icon-btn hamburger-btn" id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="#top" class="site-logo-link" aria-label="VELORA Home">
+          <span class="site-logo-orbit" aria-hidden="true">
+            <img src="images/velora-logo-header.png" alt="VELORA Logo" class="site-logo-img" width="54" height="54">
+          </span>
+          <span class="site-logo-wordmark">
+            <span class="site-logo-title">VELORA<span class="site-logo-dot" aria-hidden="true"></span></span>
+            <span class="site-logo-sub">ATELIER</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="primary-nav" aria-label="Primary Categories">
+        <ul class="nav-list">
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="shop.html?category=Footwear" class="nav-link">Footwear</a></li>
+          <li><a href="shop.html?category=Watches" class="nav-link">Watches</a></li>
+          <li><a href="shop.html?category=Apparel" class="nav-link">Apparel</a></li>
+          <li><a href="shop.html?category=Audio" class="nav-link">Audio</a></li>
+          <li><a href="offers.html" class="nav-link nav-link-deals">Today's Offers</a></li>
+          <li><a href="about-craft.html" class="nav-link">Craft</a></li>
+          <li><a href="support-faq.html" class="nav-link">Support</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-form" id="header-search-form" role="search">
+          <label for="header-search-input" class="visually-hidden">Search products</label>
+          <span class="search-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="search" id="header-search-input" class="search-input" placeholder="Search footwear, watches, audio..." autocomplete="off">
+          <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Clear search" hidden>&times;</button>
+        </form>
+
+        <button type="button" class="header-welcome-btn" data-open-welcome aria-label="Reopen welcome gift">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 12v10H4V12"></path>
+            <path d="M2 7h20v5H2z"></path>
+            <path d="M12 22V7"></path>
+            <path d="M12 7H7.5a2.5 2.5 0 1 1 2.5-2.5V7Z"></path>
+            <path d="M12 7h4.5a2.5 2.5 0 1 0-2.5-2.5V7Z"></path>
+          </svg>
+        </button>
+        <button type="button" class="header-spin-btn" data-open-wheel>
+          <img src="images/spin-wheel-badge.png" alt="Spin and Win" class="spin-trigger-icon" width="22" height="22">
+          <span>Spin &amp; Win</span>
+        </button>
+
+        <button class="icon-btn account-btn" id="account-open-btn" type="button" aria-label="Account and orders">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button class="cart-trigger-btn" id="cart-open-btn" type="button" aria-label="Open shopping cart" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="cart-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section" id="top" aria-label="Featured Categories Carousel">
+      <div class="hero-scroll-track" id="hero-scroll-track">
+        <div class="hero-carousel" id="hero-carousel" data-banner-theme="lavender" aria-roledescription="carousel" aria-label="Multi-Category Featured Carousel">
+          <div class="hero-backdrop-grid" aria-hidden="true"></div>
+          <div class="hero-stage-glows" aria-hidden="true">
+            <span class="stage-orb stage-orb-a"></span>
+            <span class="stage-orb stage-orb-b"></span>
+            <span class="stage-orb stage-orb-c"></span>
+          </div>
+
+          <div class="hero-slides-viewport">
+            <article class="hero-slide is-active" data-slide-index="0" aria-hidden="false">
+              <div class="container">
+                <div class="hero-split-grid">
+                  <div class="hero-left-col">
+                    <span class="hero-eyebrow">SIGNATURE SERIES &bull; 2026</span>
+                    <h1 class="hero-headline">Sculpted Motion. Built to Turn Heads.</h1>
+                    <p class="hero-story">
+                      Engineered with translucent sculpted cushioning and street-ready durability. Tap any of our six studio colorways to transform the entire stage.
+                    </p>
+
+                    <div class="hero-price-meta">
+                      <span class="hero-price-tag" data-slide-price="0">$245.00</span>
+                      <span class="hero-variant-caption" data-slide-label="0">Lavender Iridescent Edition</span>
+                    </div>
+
+                    <div class="hero-variant-group" role="group" aria-label="Slide 1 color options">
+                      <button type="button" class="variant-btn is-active" data-slide-variant="0" data-product-id="hero-aether-iridescent" data-img="images/hero-shoe-lavender.png" data-alt="Aether Runner 01 sneaker in Lavender Iridescent" data-price="$245.00" data-label="Lavender Iridescent Edition" data-theme="lavender" data-spec="AIR-SCULPT SOLE &bull; 240G" aria-pressed="true">
+                        <span class="variant-swatch swatch-iridescent" aria-hidden="true"></span>
+                        <span>Lavender Iridescent</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="0" data-product-id="hero-aether-crimson" data-img="images/hero-shoe-red.png" data-alt="Aether Runner 01 sneaker in Crimson Red" data-price="$255.00" data-label="Crimson Red Drop" data-theme="crimson" data-spec="RUBY NITRO SOLE &bull; 245G" aria-pressed="false">
+                        <span class="variant-swatch swatch-crimson" aria-hidden="true"></span>
+                        <span>Crimson Red</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="0" data-product-id="hero-aether-cobalt" data-img="images/hero-shoe-cobalt.png" data-alt="Aether Runner 01 sneaker in Ocean Cobalt" data-price="$250.00" data-label="Ocean Cobalt Capsule" data-theme="cobalt" data-spec="COBALT TORSION SOLE &bull; 242G" aria-pressed="false">
+                        <span class="variant-swatch swatch-cobalt" aria-hidden="true"></span>
+                        <span>Ocean Cobalt</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="0" data-product-id="hero-aether-emerald" data-img="images/hero-shoe-emerald.png" data-alt="Aether Runner 01 sneaker in Emerald Sage" data-price="$250.00" data-label="Emerald Sage Edition" data-theme="emerald" data-spec="EMERALD AERO SOLE &bull; 242G" aria-pressed="false">
+                        <span class="variant-swatch swatch-emerald" aria-hidden="true"></span>
+                        <span>Emerald Sage</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="0" data-product-id="hero-aether-amber" data-img="images/hero-shoe-amber.png" data-alt="Aether Runner 01 sneaker in Sunset Amber" data-price="$250.00" data-label="Sunset Amber Edition" data-theme="amber" data-spec="AMBER KINETIC SOLE &bull; 242G" aria-pressed="false">
+                        <span class="variant-swatch swatch-amber" aria-hidden="true"></span>
+                        <span>Sunset Amber</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="0" data-product-id="hero-aether-graphite" data-img="images/hero-shoe-graphite.png" data-alt="Aether Runner 01 sneaker in Obsidian Graphite" data-price="$245.00" data-label="Obsidian Graphite Studio" data-theme="graphite" data-spec="GRAPHITE CARBON SOLE &bull; 238G" aria-pressed="false">
+                        <span class="variant-swatch swatch-graphite" aria-hidden="true"></span>
+                        <span>Obsidian Graphite</span>
+                      </button>
+                    </div>
+
+                    <div class="hero-cta-row">
+                      <button type="button" class="btn-crimson hero-action-btn" data-slide-buy="0">Shop Now</button>
+                      <button type="button" class="btn-outline-dark hero-action-btn" data-slide-qv="0">Quick View</button>
+                    </div>
+                  </div>
+
+                  <div class="hero-right-stage">
+                    <div class="hero-circle-stage">
+                      <span class="hero-ripple-wave hero-ripple-wave-1" aria-hidden="true"></span>
+                      <span class="hero-ripple-wave hero-ripple-wave-2" aria-hidden="true"></span>
+                      <span class="hero-morph-halo" aria-hidden="true"></span>
+                      <span class="hero-burst-ring" aria-hidden="true"></span>
+                      <span class="hero-spec-pill" data-slide-spec="0">AIR-SCULPT SOLE &bull; 240G</span>
+                      <div class="hero-shoe-frame">
+                        <div class="hero-spin-wrapper is-spinning">
+                          <div class="hero-float-wrapper">
+                            <img src="images/hero-shoe-lavender.png" alt="Aether Runner 01 sneaker in Lavender Iridescent" class="hero-shoe-img" data-slide-img="0" width="430" height="340">
+                          </div>
+                        </div>
+                        <span class="hero-floor-shadow" aria-hidden="true"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hero-slide" data-slide-index="1" aria-hidden="true">
+              <div class="container">
+                <div class="hero-split-grid">
+                  <div class="hero-left-col">
+                    <span class="hero-eyebrow">CHRONOGRAPH SERIES &bull; 38MM</span>
+                    <h2 class="hero-headline">Precision Engineered. Timeless On Every Wrist.</h2>
+                    <p class="hero-story">
+                      Bead-blasted surgical steel architecture paired with sapphire crystal clarity and automatic mechanical precision for daily calibration.
+                    </p>
+
+                    <div class="hero-price-meta">
+                      <span class="hero-price-tag" data-slide-price="1">$249.00</span>
+                      <span class="hero-variant-caption" data-slide-label="1">Chrono Field &middot; Brushed Steel</span>
+                    </div>
+
+                    <div class="hero-variant-group" role="group" aria-label="Slide 2 watch options">
+                      <button type="button" class="variant-btn is-active" data-slide-variant="1" data-product-id="hero-watch-steel" data-img="images/hero-watch-silver.png" data-alt="Chrono Field Watch in brushed steel" data-price="$249.00" data-label="Chrono Field · Brushed Steel" data-theme="violet-mist" data-spec="SAPPHIRE CRYSTAL &bull; 10ATM" aria-pressed="true">
+                        <span class="variant-swatch swatch-titanium" aria-hidden="true"></span>
+                        <span>Steel Link</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="1" data-product-id="hero-watch-amber" data-img="images/hero-watch-tan-belt.png" data-alt="Chrono Field Watch in Sunset Gold" data-price="$265.00" data-label="Chrono Field · Sunset Gold" data-theme="amber" data-spec="BRUSHED GOLD &bull; 10ATM" aria-pressed="false">
+                        <span class="variant-swatch swatch-amber" aria-hidden="true"></span>
+                        <span>Saddle Tan</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="1" data-product-id="hero-watch-crimson" data-img="images/hero-watch-crimson-belt.png" data-alt="Chrono Field Watch with a crimson leather belt" data-price="$259.00" data-label="Chrono Field · Crimson Leather" data-theme="crimson" data-spec="RUBY ANODIZED BEZEL &bull; 10ATM" aria-pressed="false">
+                        <span class="variant-swatch swatch-crimson" aria-hidden="true"></span>
+                        <span>Crimson Leather</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="1" data-product-id="hero-watch-cobalt" data-img="images/hero-watch-navy-belt.png" data-alt="Chrono Field Watch with a midnight navy belt" data-price="$255.00" data-label="Chrono Field · Midnight Navy" data-theme="cobalt" data-spec="SAPPHIRE COBALT &bull; 10ATM" aria-pressed="false">
+                        <span class="variant-swatch swatch-cobalt" aria-hidden="true"></span>
+                        <span>Midnight Navy</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="1" data-product-id="hero-watch-emerald" data-img="images/hero-watch-emerald-belt.png" data-alt="Chrono Field Watch with a forest suede belt" data-price="$255.00" data-label="Chrono Field · Forest Suede" data-theme="emerald" data-spec="EMERALD EDITION &bull; 10ATM" aria-pressed="false">
+                        <span class="variant-swatch swatch-emerald" aria-hidden="true"></span>
+                        <span>Forest Suede</span>
+                      </button>
+                    </div>
+
+                    <div class="hero-cta-row">
+                      <button type="button" class="btn-crimson hero-action-btn" data-slide-buy="1">Shop Watches</button>
+                      <button type="button" class="btn-outline-dark hero-action-btn" data-slide-qv="1">Quick View</button>
+                    </div>
+                  </div>
+
+                  <div class="hero-right-stage">
+                    <div class="hero-circle-stage">
+                      <span class="hero-ripple-wave hero-ripple-wave-1" aria-hidden="true"></span>
+                      <span class="hero-ripple-wave hero-ripple-wave-2" aria-hidden="true"></span>
+                      <span class="hero-morph-halo" aria-hidden="true"></span>
+                      <span class="hero-burst-ring" aria-hidden="true"></span>
+                      <span class="hero-spec-pill" data-slide-spec="1">SAPPHIRE CRYSTAL &bull; 10ATM</span>
+                      <div class="hero-shoe-frame">
+                        <div class="hero-spin-wrapper">
+                          <div class="hero-float-wrapper">
+                            <img src="images/hero-watch-silver.png" alt="Chrono Field Watch in brushed steel" class="hero-shoe-img" data-slide-img="1" width="500" height="400">
+                          </div>
+                        </div>
+                        <span class="hero-floor-shadow" aria-hidden="true"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hero-slide" data-slide-index="2" aria-hidden="true">
+              <div class="container">
+                <div class="hero-split-grid">
+                  <div class="hero-left-col">
+                    <span class="hero-eyebrow">EVERYDAY LAYERS &bull; MODERN ESSENTIALS</span>
+                    <h2 class="hero-headline">Considered Layers. Ready for Every Day.</h2>
+                    <p class="hero-story">
+                      Refined everyday apparel in versatile shades, built with considered fabrics and comfortable, easy-to-style silhouettes.
+                    </p>
+
+                    <div class="hero-price-meta">
+                      <span class="hero-price-tag" data-slide-price="2">$235.00</span>
+                      <span class="hero-variant-caption" data-slide-label="2">Everyday Overshirt &middot; Stone</span>
+                    </div>
+
+                    <div class="hero-variant-group" role="group" aria-label="Slide 3 apparel color options">
+                      <button type="button" class="variant-btn is-active" data-slide-variant="2" data-product-id="hero-apparel-sand" data-img="images/hero-apparel-stone.png" data-alt="Everyday overshirt in stone" data-price="$235.00" data-label="Everyday Overshirt · Stone" data-theme="orchid" data-spec="BRUSHED COTTON &bull; STONE" aria-pressed="true">
+                        <span class="variant-swatch swatch-cream" aria-hidden="true"></span>
+                        <span>Stone</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="2" data-product-id="hero-archive-amber" data-img="images/hero-apparel-crimson.png" data-alt="Everyday overshirt in crimson" data-price="$245.00" data-label="Everyday Overshirt · Crimson" data-theme="crimson" data-spec="COTTON TWILL &bull; CRIMSON" aria-pressed="false">
+                        <span class="variant-swatch swatch-crimson" aria-hidden="true"></span>
+                        <span>Crimson</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="2" data-product-id="hero-archive-cobalt" data-img="images/hero-apparel-cobalt.png" data-alt="Everyday overshirt in cobalt" data-price="$240.00" data-label="Everyday Overshirt · Cobalt" data-theme="cobalt" data-spec="COTTON TWILL &bull; COBALT" aria-pressed="false">
+                        <span class="variant-swatch swatch-cobalt" aria-hidden="true"></span>
+                        <span>Cobalt</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="2" data-product-id="hero-archive-emerald" data-img="images/hero-apparel-sage.png" data-alt="Everyday overshirt in sage" data-price="$240.00" data-label="Everyday Overshirt · Sage" data-theme="emerald" data-spec="COTTON TWILL &bull; SAGE" aria-pressed="false">
+                        <span class="variant-swatch swatch-emerald" aria-hidden="true"></span>
+                        <span>Sage</span>
+                      </button>
+                    </div>
+
+                    <div class="hero-cta-row">
+                      <button type="button" class="btn-crimson hero-action-btn" data-slide-buy="2">Shop Archive</button>
+                      <button type="button" class="btn-outline-dark hero-action-btn" data-slide-qv="2">Quick View</button>
+                    </div>
+                  </div>
+
+                  <div class="hero-right-stage">
+                    <div class="hero-circle-stage">
+                      <span class="hero-ripple-wave hero-ripple-wave-1" aria-hidden="true"></span>
+                      <span class="hero-ripple-wave hero-ripple-wave-2" aria-hidden="true"></span>
+                      <span class="hero-morph-halo" aria-hidden="true"></span>
+                      <span class="hero-burst-ring" aria-hidden="true"></span>
+                      <span class="hero-spec-pill" data-slide-spec="2">HERITAGE SUEDE &bull; GUM SOLE</span>
+                      <div class="hero-shoe-frame">
+                        <div class="hero-spin-wrapper">
+                          <div class="hero-float-wrapper">
+                            <img src="images/hero-apparel-stone.png" alt="Everyday overshirt in stone" class="hero-shoe-img" data-slide-img="2" width="500" height="400">
+                          </div>
+                        </div>
+                        <span class="hero-floor-shadow" aria-hidden="true"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hero-slide" data-slide-index="3" aria-hidden="true">
+              <div class="container">
+                <div class="hero-split-grid">
+                  <div class="hero-left-col">
+                    <span class="hero-eyebrow">STUDIO AUDIO &bull; PLANAR SERIES</span>
+                    <h2 class="hero-headline">Pure Acoustic Clarity. All-Day Comfort.</h2>
+                    <p class="hero-story">
+                      Aerospace titanium headband paired with memory-foam slate earcups and planar-magnetic transducers engineered for immersive studio fidelity.
+                    </p>
+
+                    <div class="hero-price-meta">
+                      <span class="hero-price-tag" data-slide-price="3">$199.00</span>
+                      <span class="hero-variant-caption" data-slide-label="3">Studio Reference Cans &middot; Violet</span>
+                    </div>
+
+                    <div class="hero-variant-group" role="group" aria-label="Slide 4 audio finishes">
+                      <button type="button" class="variant-btn is-active" data-slide-variant="3" data-product-id="hero-headphones-titanium" data-img="images/hero-headphones-violet.png" data-alt="Wireless Studio Headphones in violet" data-price="$199.00" data-label="Studio Reference Cans · Violet" data-theme="lavender-mist" data-spec="50MM PLANAR &bull; 38HR BATTERY" aria-pressed="true">
+                        <span class="variant-swatch swatch-violet" aria-hidden="true"></span>
+                        <span>Violet</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="3" data-product-id="hero-headphones-crimson" data-img="images/hero-headphones-crimson.png" data-alt="Wireless Studio Headphones in Crimson Studio" data-price="$209.00" data-label="Studio Reference Cans · Crimson" data-theme="crimson" data-spec="CRIMSON ACOUSTIC &bull; 38HR" aria-pressed="false">
+                        <span class="variant-swatch swatch-crimson" aria-hidden="true"></span>
+                        <span>Crimson Studio</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="3" data-product-id="hero-headphones-cobalt" data-img="images/hero-headphones-cobalt.png" data-alt="Wireless Studio Headphones in Cobalt Planar" data-price="$205.00" data-label="Studio Reference Cans · Cobalt" data-theme="cobalt" data-spec="COBALT PLANAR &bull; 38HR" aria-pressed="false">
+                        <span class="variant-swatch swatch-cobalt" aria-hidden="true"></span>
+                        <span>Cobalt Planar</span>
+                      </button>
+                      <button type="button" class="variant-btn" data-slide-variant="3" data-product-id="hero-headphones-graphite" data-img="images/hero-headphones-graphite.png" data-alt="Wireless Studio Headphones in graphite" data-price="$215.00" data-label="Studio Reference Cans · Graphite" data-theme="graphite" data-spec="GRAPHITE PLANAR &bull; 38HR" aria-pressed="false">
+                        <span class="variant-swatch swatch-graphite" aria-hidden="true"></span>
+                        <span>Graphite</span>
+                      </button>
+                    </div>
+
+                    <div class="hero-cta-row">
+                      <button type="button" class="btn-crimson hero-action-btn" data-slide-buy="3">Shop Audio</button>
+                      <button type="button" class="btn-outline-dark hero-action-btn" data-slide-qv="3">Quick View</button>
+                    </div>
+                  </div>
+
+                  <div class="hero-right-stage">
+                    <div class="hero-circle-stage">
+                      <span class="hero-ripple-wave hero-ripple-wave-1" aria-hidden="true"></span>
+                      <span class="hero-ripple-wave hero-ripple-wave-2" aria-hidden="true"></span>
+                      <span class="hero-morph-halo" aria-hidden="true"></span>
+                      <span class="hero-burst-ring" aria-hidden="true"></span>
+                      <span class="hero-spec-pill" data-slide-spec="3">50MM PLANAR &bull; 38HR BATTERY</span>
+                      <div class="hero-shoe-frame">
+                        <div class="hero-spin-wrapper">
+                          <div class="hero-float-wrapper">
+                            <img src="images/hero-headphones-violet.png" alt="Wireless Studio Headphones in violet" class="hero-shoe-img" data-slide-img="3" width="500" height="400">
+                          </div>
+                        </div>
+                        <span class="hero-floor-shadow" aria-hidden="true"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="hero-arrow hero-arrow-prev" id="hero-prev-btn" aria-label="Previous slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <button type="button" class="hero-arrow hero-arrow-next" id="hero-next-btn" aria-label="Next slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="hero-dots" role="tablist" aria-label="Slide indicators">
+            <button type="button" class="hero-dot is-active" role="tab" aria-selected="true" aria-label="Slide 1: Footwear" data-slide-target="0"></button>
+            <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 2: Watches" data-slide-target="1"></button>
+            <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 3: Apparel" data-slide-target="2"></button>
+            <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 4: Audio" data-slide-target="3"></button>
+          </div>
+
+          <div class="hero-timer-bar" aria-hidden="true">
+            <span class="hero-timer-fill" id="hero-timer-fill"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cinema-section" id="cinema-carousel-section" aria-labelledby="cinema-heading">
+      <div class="container">
+        <header class="cinema-header">
+          <span class="section-eyebrow">IN MOTION &bull; STUDIO REEL</span>
+          <h2 class="section-title cinema-title" id="cinema-heading">Experience Every Angle in Motion</h2>
+        </header>
+      </div>
+
+      <div class="cinema-stage-wrapper">
+        <div class="cinema-stage" id="cinema-stage" role="region" aria-roledescription="carousel" aria-label="3D Perspective Video Carousel">
+          <button type="button" class="cinema-card is-video-fallback" data-cinema-index="0" data-offset="0" data-product-id="hero-aether-iridescent" data-title="Aether Runner 01 — Lavender Iridescent" data-price="$245.00" data-material="Translucent TPU &amp; Knit" aria-label="Focus reel: Aether Runner 01 Lavender Iridescent">
+            <video class="cinema-video" autoplay muted loop playsinline poster="images/cinema-poster-1.jpg">
+              <source src="videos/cinema-reel-1.mp4" type="video/mp4">
+            </video>
+            <span class="cinema-kinetic-stage" aria-hidden="true">
+              <span class="cinema-kinetic-glow"></span>
+              <img src="images/hero-shoe-lavender.png" alt="" class="cinema-kinetic-product motion-anim-float">
+            </span>
+            <span class="cinema-card-badge">REEL 01 &bull; FOOTWEAR</span>
+          </button>
+
+          <button type="button" class="cinema-card is-video-fallback" data-cinema-index="1" data-offset="1" data-product-id="hero-aether-crimson" data-title="Aether Runner 01 — Crimson Red" data-price="$255.00" data-material="Ruby Nitro Cushioned Sole" aria-label="Focus reel: Aether Runner 01 Crimson Red">
+            <video class="cinema-video" autoplay muted loop playsinline poster="images/cinema-poster-2.jpg">
+              <source src="videos/cinema-reel-2.mp4" type="video/mp4">
+            </video>
+            <span class="cinema-kinetic-stage" aria-hidden="true">
+              <span class="cinema-kinetic-glow"></span>
+              <img src="images/hero-shoe-red.png" alt="" class="cinema-kinetic-product motion-anim-pulse">
+            </span>
+            <span class="cinema-card-badge">REEL 02 &bull; CRIMSON</span>
+          </button>
+
+          <button type="button" class="cinema-card is-video-fallback" data-cinema-index="2" data-offset="2" data-product-id="hero-watch-steel" data-title="Chrono Field Watch — 38mm Steel" data-price="$249.00" data-material="Bead-Blasted 316L Steel" aria-label="Focus reel: Chrono Field Watch">
+            <video class="cinema-video" autoplay muted loop playsinline poster="images/cinema-poster-3.jpg">
+              <source src="videos/cinema-reel-3.mp4" type="video/mp4">
+            </video>
+            <span class="cinema-kinetic-stage" aria-hidden="true">
+              <span class="cinema-kinetic-glow"></span>
+              <img src="images/hero-watch-silver.png" alt="" class="cinema-kinetic-product motion-anim-breathe">
+            </span>
+            <span class="cinema-card-badge">REEL 03 &bull; CHRONOGRAPH</span>
+          </button>
+
+          <button type="button" class="cinema-card is-video-fallback" data-cinema-index="3" data-offset="-2" data-product-id="hero-headphones-titanium" data-title="Studio Reference Cans — Violet" data-price="$199.00" data-material="50mm Planar Drivers" aria-label="Focus reel: Studio Reference Cans">
+            <video class="cinema-video" autoplay muted loop playsinline poster="images/cinema-poster-4.jpg">
+              <source src="videos/cinema-reel-4.mp4" type="video/mp4">
+            </video>
+            <span class="cinema-kinetic-stage" aria-hidden="true">
+              <span class="cinema-kinetic-glow"></span>
+              <img src="images/hero-headphones-violet.png" alt="" class="cinema-kinetic-product motion-anim-drift">
+            </span>
+            <span class="cinema-card-badge">REEL 04 &bull; STUDIO AUDIO</span>
+          </button>
+
+          <button type="button" class="cinema-card is-video-fallback" data-cinema-index="4" data-offset="-1" data-product-id="hero-apparel-sand" data-title="Everyday Overshirt — Stone" data-price="$235.00" data-material="Brushed Cotton" aria-label="Focus reel: Everyday Overshirt in Stone">
+            <video class="cinema-video" autoplay muted loop playsinline poster="images/cinema-poster-5.jpg">
+              <source src="videos/cinema-reel-5.mp4" type="video/mp4">
+            </video>
+            <span class="cinema-kinetic-stage" aria-hidden="true">
+              <span class="cinema-kinetic-glow"></span>
+              <img src="images/hero-apparel-stone.png" alt="" class="cinema-kinetic-product motion-anim-orbit">
+            </span>
+            <span class="cinema-card-badge">REEL 05 &bull; ARCHIVE</span>
+          </button>
+        </div>
+
+        <div class="cinema-controls-row">
+          <button type="button" class="cinema-nav-pill" id="cinema-prev-btn" aria-label="Previous reel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Prev</span>
+          </button>
+
+          <button type="button" class="cinema-theater-pill" id="cinema-theater-btn" aria-label="Watch selected reel in theater mode">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <polyline points="9 21 3 21 3 15"></polyline>
+              <line x1="21" y1="3" x2="14" y2="10"></line>
+              <line x1="3" y1="21" x2="10" y2="14"></line>
+            </svg>
+            <span>Theater View</span>
+          </button>
+
+          <button type="button" class="cinema-nav-pill" id="cinema-next-btn" aria-label="Next reel">
+            <span>Next</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="cinema-live-bar" id="cinema-live-bar">
+          <div class="cinema-live-meta">
+            <span class="cinema-material-tag" id="cinema-live-material">Translucent TPU &amp; Knit</span>
+            <h3 class="cinema-live-title" id="cinema-live-title">Aether Runner 01 — Lavender Iridescent</h3>
+          </div>
+          <div class="cinema-live-cta">
+            <span class="cinema-live-price" id="cinema-live-price">$245.00</span>
+            <button type="button" class="btn-crimson cinema-add-btn" id="cinema-add-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="perimeter-section" id="perimeter-gallery" aria-labelledby="perimeter-heading">
+      <div class="perimeter-group perimeter-group-top" role="group" aria-label="Featured products moving left to right">
+        <div class="perimeter-track-inner">
+        <button type="button" class="perimeter-card perimeter-pos-1" data-depth="0.8" data-bloom-x="-140px" data-bloom-y="-120px" data-bloom-delay="0ms" data-product-id="hero-aether-iridescent" data-name="Aether Runner 01 — Lavender" data-category="Footwear" data-price="$245" aria-label="Inspect Aether Runner 01 Lavender Iridescent, $245">
+          <img src="images/perimeter-item-1.png" alt="Aether Runner 01 Lavender Iridescent" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Aether Lavender &bull; $245</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-2" data-depth="0.4" data-bloom-x="-70px" data-bloom-y="-140px" data-bloom-delay="45ms" data-product-id="hero-watch-steel" data-name="Chrono Field Watch 38mm" data-category="Watches" data-price="$249" aria-label="Inspect Chrono Field Watch, $249">
+          <img src="images/perimeter-item-2.png" alt="Chrono Field Watch 38mm" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Chrono Field &bull; $249</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-3 perimeter-card-optional" data-depth="1.2" data-bloom-x="0px" data-bloom-y="-150px" data-bloom-delay="90ms" data-product-id="hero-headphones-titanium" data-name="Studio Reference Cans" data-category="Audio" data-price="$199" aria-label="Inspect Studio Reference Cans, $199">
+          <img src="images/perimeter-item-3.png" alt="Studio Reference Cans Violet" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Studio Cans &bull; $199</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-4" data-depth="0.4" data-bloom-x="70px" data-bloom-y="-140px" data-bloom-delay="135ms" data-product-id="hero-apparel-sand" data-name="Everyday Overshirt — Stone" data-category="Apparel" data-price="$235" aria-label="Inspect Everyday Overshirt Stone, $235">
+          <img src="images/perimeter-item-4.png" alt="Everyday Overshirt in stone" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Everyday Overshirt &bull; $235</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-5" data-depth="0.8" data-bloom-x="140px" data-bloom-y="-120px" data-bloom-delay="180ms" data-product-id="hero-aether-crimson" data-name="Aether Runner — Crimson Red" data-category="Footwear" data-price="$255" aria-label="Inspect Aether Runner Crimson Red, $255">
+          <img src="images/perimeter-item-5.png" alt="Aether Runner Crimson Red" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Crimson Drop &bull; $255</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-6" data-depth="1.2" data-bloom-x="160px" data-bloom-y="-60px" data-bloom-delay="225ms" data-product-id="p-audio-03" data-name="Prism Audio Deck" data-category="Audio" data-price="$165" aria-label="Inspect Prism Audio Deck, $165">
+          <img src="images/perimeter-item-6.png" alt="Prism Audio Deck" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Prism Deck &bull; $165</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-7 perimeter-card-optional" data-depth="0.8" data-bloom-x="180px" data-bloom-y="0px" data-bloom-delay="270ms" data-product-id="p-speaker-04" data-name="Monolith Desk Speaker" data-category="Audio" data-price="$310" aria-label="Inspect Monolith Desk Speaker, $310">
+          <img src="images/perimeter-item-7.png" alt="Monolith Desk Speaker" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Monolith &bull; $310</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-8" data-depth="0.4" data-bloom-x="160px" data-bloom-y="60px" data-bloom-delay="315ms" data-product-id="hero-aether-cobalt" data-name="Aether Runner — Ocean Cobalt" data-category="Footwear" data-price="$250" aria-label="Inspect Aether Runner Ocean Cobalt, $250">
+          <img src="images/perimeter-item-8.png" alt="Aether Runner Ocean Cobalt" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Ocean Cobalt &bull; $250</span>
+        </button>
+        </div>
+      </div>
+
+      <div class="perimeter-center-statement">
+        <span class="perimeter-eyebrow">CURATED ATELIER COLLECTION</span>
+        <h2 class="perimeter-headline" id="perimeter-heading">
+          Crafted for <span class="perimeter-accent-word">everyday</span>, a multi-category store curating timeless objects for modern living.
+        </h2>
+        <button type="button" class="perimeter-live-pill" id="perimeter-explore-btn">
+          <span class="perimeter-pill-tag" id="perimeter-pill-category" hidden>Footwear</span>
+          <span class="perimeter-pill-label" id="perimeter-pill-label">Explore All 16 Pieces</span>
+          <span class="perimeter-pill-price" id="perimeter-pill-price" hidden>$245</span>
+        </button>
+      </div>
+
+      <div class="perimeter-group perimeter-group-bottom" role="group" aria-label="Featured products moving right to left">
+        <div class="perimeter-track-inner">
+        <button type="button" class="perimeter-card perimeter-pos-9" data-depth="0.8" data-bloom-x="140px" data-bloom-y="120px" data-bloom-delay="360ms" data-product-id="p-handheld-01" data-name="Pocket Console M1" data-category="Audio" data-price="$189" aria-label="Inspect Pocket Console M1, $189">
+          <img src="images/perimeter-item-9.png" alt="Pocket Console M1" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Console M1 &bull; $189</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-10" data-depth="1.2" data-bloom-x="70px" data-bloom-y="140px" data-bloom-delay="405ms" data-product-id="hero-aether-emerald" data-name="Aether Runner — Emerald Sage" data-category="Footwear" data-price="$250" aria-label="Inspect Aether Runner Emerald Sage, $250">
+          <img src="images/perimeter-item-10.png" alt="Aether Runner Emerald Sage" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Emerald Sage &bull; $250</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-11 perimeter-card-optional" data-depth="0.4" data-bloom-x="0px" data-bloom-y="150px" data-bloom-delay="450ms" data-product-id="p-synth-07" data-name="Tactile Macro Synth" data-category="Apparel" data-price="$145" aria-label="Inspect Tactile Macro Synth, $145">
+          <img src="images/perimeter-item-11.png" alt="Tactile Macro Synth" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Macro Synth &bull; $145</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-12" data-depth="0.8" data-bloom-x="-70px" data-bloom-y="140px" data-bloom-delay="495ms" data-product-id="hero-aether-amber" data-name="Aether Runner — Sunset Amber" data-category="Footwear" data-price="$250" aria-label="Inspect Aether Runner Sunset Amber, $250">
+          <img src="images/perimeter-item-12.png" alt="Aether Runner Sunset Amber" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Sunset Amber &bull; $250</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-13" data-depth="1.2" data-bloom-x="-140px" data-bloom-y="120px" data-bloom-delay="540ms" data-product-id="p-mule-08" data-name="Cloud Ribbed Mule" data-category="Footwear" data-price="$135" aria-label="Inspect Cloud Ribbed Mule, $135">
+          <img src="images/perimeter-item-13.png" alt="Cloud Ribbed Mule" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Cloud Mule &bull; $135</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-14" data-depth="0.4" data-bloom-x="-160px" data-bloom-y="60px" data-bloom-delay="560ms" data-product-id="hero-apex-crimson" data-name="Apex High Crimson Archive" data-category="Footwear" data-price="$275" aria-label="Inspect Apex High Crimson Archive, $275">
+          <img src="images/perimeter-item-14.png" alt="Apex High Crimson Archive" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Apex Crimson &bull; $275</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-15 perimeter-card-optional" data-depth="1.2" data-bloom-x="-180px" data-bloom-y="0px" data-bloom-delay="580ms" data-product-id="hero-aether-graphite" data-name="Aether Runner — Graphite" data-category="Footwear" data-price="$245" aria-label="Inspect Aether Runner Obsidian Graphite, $245">
+          <img src="images/perimeter-item-15.png" alt="Aether Runner Obsidian Graphite" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Graphite &bull; $245</span>
+        </button>
+
+        <button type="button" class="perimeter-card perimeter-pos-16" data-depth="0.8" data-bloom-x="-160px" data-bloom-y="-60px" data-bloom-delay="600ms" data-product-id="p-shoe-02" data-name="Strata Knit Runner" data-category="Footwear" data-price="$220" aria-label="Inspect Strata Knit Runner, $220">
+          <img src="images/perimeter-item-16.png" alt="Strata Knit Runner" class="perimeter-card-img" width="124" height="124">
+          <span class="perimeter-card-sheen" aria-hidden="true"></span>
+          <span class="perimeter-price-pill">Strata Knit &bull; $220</span>
+        </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="offers-section" id="special-offers" aria-labelledby="offers-heading">
+      <div class="container">
+        <div class="offers-frame">
+          <header class="offers-header">
+            <div>
+              <span class="section-eyebrow">DAILY FLASH DROPS</span>
+              <h2 class="section-title" id="offers-heading">Today's Special Offers</h2>
+            </div>
+            <div class="deal-countdown" aria-label="Flash deal countdown" aria-live="polite">
+              <span class="deal-countdown-label">ENDS IN:</span>
+              <span class="deal-time" id="deal-hours">06</span><b>h</b>
+              <span class="deal-time" id="deal-minutes">42</span><b>m</b>
+              <span class="deal-time" id="deal-seconds">19</span><b>s</b>
+            </div>
+          </header>
+
+          <div class="offers-grid">
+            <article class="offer-card offer-tone-ivory" data-product-id="hero-aether-iridescent" data-sale-price="168" data-original-price="240">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-1.png">
+                <source src="videos/offer-motion-1.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-1.png" alt="Aether Runner in lavender" class="offer-fallback-img">
+              <span class="offer-ribbon">30% OFF</span>
+              <span class="offer-stock">Only 4 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Aether Runner 01</h3><div class="offer-prices"><strong>$168.00</strong><s>$240.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-crimson" data-product-id="hero-aether-crimson" data-sale-price="180" data-original-price="255">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-2.png">
+                <source src="videos/offer-motion-2.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-2.png" alt="Aether Runner in crimson" class="offer-fallback-img">
+              <span class="offer-ribbon">TODAY ONLY</span>
+              <span class="offer-stock">Only 3 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Crimson Aether</h3><div class="offer-prices"><strong>$180.00</strong><s>$255.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-slate" data-product-id="hero-watch-steel" data-sale-price="174" data-original-price="249">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-3.png">
+                <source src="videos/offer-motion-3.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-3.png" alt="Chrono Field watch" class="offer-fallback-img">
+              <span class="offer-ribbon">SAVE $75</span>
+              <span class="offer-stock">Only 6 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Chrono Field 38</h3><div class="offer-prices"><strong>$174.00</strong><s>$249.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-blush" data-product-id="hero-headphones-titanium" data-sale-price="149" data-original-price="199">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-4.png">
+                <source src="videos/offer-motion-4.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-4.png" alt="Studio Reference headphones" class="offer-fallback-img">
+              <span class="offer-ribbon">25% OFF</span>
+              <span class="offer-stock">Only 5 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Studio Reference Cans</h3><div class="offer-prices"><strong>$149.00</strong><s>$199.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-ice" data-product-id="hero-apparel-sand" data-sale-price="165" data-original-price="235">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-5.png">
+                <source src="videos/offer-motion-5.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-5.png" alt="Everyday overshirt in stone" class="offer-fallback-img">
+              <span class="offer-ribbon">TODAY ONLY</span>
+              <span class="offer-stock">Only 7 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Everyday Overshirt</h3><div class="offer-prices"><strong>$165.00</strong><s>$235.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+
+            <article class="offer-card offer-tone-sand" data-product-id="p-handheld-01" data-sale-price="132" data-original-price="189">
+              <video class="offer-video" autoplay muted loop playsinline poster="images/offer-item-6.png">
+                <source src="videos/offer-motion-6.mp4" type="video/mp4">
+              </video>
+              <img src="images/offer-item-6.png" alt="Pocket Console M1" class="offer-fallback-img">
+              <span class="offer-ribbon">SAVE $57</span>
+              <span class="offer-stock">Only 2 Left</span>
+              <div class="offer-deal-bar">
+                <div><h3>Pocket Console M1</h3><div class="offer-prices"><strong>$132.00</strong><s>$189.00</s></div></div>
+                <button type="button" class="offer-claim-btn">Claim Offer</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="circle-carousel-section" id="circle-carousel-section" aria-labelledby="circle-carousel-heading">
+      <div class="container">
+        <div class="circle-carousel-header">
+          <div>
+            <span class="section-eyebrow">CENTER-ZOOM SHOWCASE</span>
+            <h2 class="section-title" id="circle-carousel-heading">Curated Editions in Focus</h2>
+          </div>
+
+          <div class="circle-nav-group">
+            <button type="button" class="circle-arrow-btn" id="circle-prev-btn" aria-label="Previous circular item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="circle-arrow-btn" id="circle-next-btn" aria-label="Next circular item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="circle-stage" id="circle-stage" role="region" aria-roledescription="carousel" aria-label="Circular Center-Zoom Product Carousel">
+          <button type="button" class="circle-card" data-circle-index="0" data-circle-offset="0" data-product-id="hero-aether-iridescent" data-title="Aether Runner 01 — Lavender Iridescent" data-category="Footwear" data-price="$245.00" data-spec="AIR-SCULPT SOLE &bull; 240G" aria-label="Inspect Aether Runner 01 Lavender Iridescent">
+            <img src="images/circle-carousel-1.png" alt="Aether Runner 01 Lavender Iridescent" class="circle-card-img" width="240" height="240">
+          </button>
+          <button type="button" class="circle-card" data-circle-index="1" data-circle-offset="1" data-product-id="hero-aether-crimson" data-title="Aether Runner 01 — Crimson Red" data-category="Footwear" data-price="$255.00" data-spec="RUBY NITRO SOLE &bull; 245G" aria-label="Inspect Aether Runner 01 Crimson Red">
+            <img src="images/circle-carousel-2.png" alt="Aether Runner 01 Crimson Red" class="circle-card-img" width="240" height="240">
+          </button>
+          <button type="button" class="circle-card" data-circle-index="2" data-circle-offset="2" data-product-id="hero-watch-steel" data-title="Chrono Field Watch — 38mm Steel" data-category="Watches" data-price="$249.00" data-spec="316L STEEL &bull; SAPPHIRE GLASS" aria-label="Inspect Chrono Field Watch">
+            <img src="images/circle-carousel-3.png" alt="Chrono Field Watch 38mm Steel" class="circle-card-img" width="240" height="240">
+          </button>
+          <button type="button" class="circle-card" data-circle-index="3" data-circle-offset="3" data-product-id="hero-headphones-titanium" data-title="Studio Reference Cans — Violet" data-category="Audio" data-price="$199.00" data-spec="50MM PLANAR &bull; 38HR BATTERY" aria-label="Inspect Studio Reference Cans">
+            <img src="images/circle-carousel-4.png" alt="Studio Reference Cans Violet" class="circle-card-img" width="240" height="240">
+          </button>
+          <button type="button" class="circle-card" data-circle-index="4" data-circle-offset="-3" data-product-id="hero-apparel-sand" data-title="Everyday Overshirt — Stone" data-category="Apparel" data-price="$235.00" data-spec="BRUSHED COTTON &bull; STONE" aria-label="Inspect Everyday Overshirt Stone">
+            <img src="images/circle-carousel-5.png" alt="Everyday Overshirt in stone" class="circle-card-img" width="240" height="240">
+          </button>
+          <button type="button" class="circle-card" data-circle-index="5" data-circle-offset="-2" data-product-id="p-audio-03" data-title="Prism Audio Deck" data-category="Audio" data-price="$165.00" data-spec="DUAL DAC &bull; HI-RES AUDIO" aria-label="Inspect Prism Audio Deck">
+            <img src="images/circle-carousel-6.png" alt="Prism Audio Deck" class="circle-card-img" width="240" height="240">
+          </button>
+          <button type="button" class="circle-card" data-circle-index="6" data-circle-offset="-1" data-product-id="p-handheld-01" data-title="Pocket Console M1" data-category="Audio" data-price="$189.00" data-spec="ALUMINUM BODY &bull; IPS DISPLAY" aria-label="Inspect Pocket Console M1">
+            <img src="images/circle-carousel-7.png" alt="Pocket Console M1" class="circle-card-img" width="240" height="240">
+          </button>
+        </div>
+
+        <div class="circle-caption-bar" id="circle-caption-bar">
+          <div class="circle-caption-meta">
+            <span class="circle-caption-category" id="circle-caption-category">Footwear</span>
+            <h3 class="circle-caption-title" id="circle-caption-title">Aether Runner 01 — Lavender Iridescent</h3>
+            <span class="circle-caption-price" id="circle-caption-price">$245.00</span>
+          </div>
+          <div class="circle-caption-actions">
+            <button type="button" class="btn-crimson" id="circle-add-btn">Add to Cart</button>
+            <button type="button" class="btn-outline-dark" id="circle-qv-btn">Quick View</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalog-section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <span class="section-eyebrow">CURATED STOREFRONT</span>
+            <h2 class="section-title" id="catalog-heading">Featured Objects</h2>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Product category filters">
+              <span class="filter-pill-indicator" id="filter-pill-indicator" aria-hidden="true"></span>
+              <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-category="All">All Objects</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Footwear">Footwear</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Watches">Watches</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Apparel">Apparel</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Audio">Audio</button>
+            </div>
+
+            <div class="view-toggle" role="group" aria-label="Catalog layout view">
+              <button type="button" class="view-btn is-active" id="view-grid-btn" aria-label="Grid view" aria-pressed="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                </svg>
+              </button>
+              <button type="button" class="view-btn" id="view-list-btn" aria-label="List view" aria-pressed="false">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="8" y1="6" x2="21" y2="6"></line>
+                  <line x1="8" y1="12" x2="21" y2="12"></line>
+                  <line x1="8" y1="18" x2="21" y2="18"></line>
+                  <circle cx="4" cy="6" r="1"></circle>
+                  <circle cx="4" cy="12" r="1"></circle>
+                  <circle cx="4" cy="18" r="1"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-status-bar" id="catalog-status-bar" hidden>
+          <span id="catalog-status-text"></span>
+          <button type="button" class="reset-filter-btn" id="reset-filters-btn">Show all items</button>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="orbital-section" id="orbital-showcase" aria-labelledby="orbital-heading">
+      <div class="container">
+        <div class="orbital-studio-card">
+          <div class="orbital-header">
+            <div>
+              <span class="section-eyebrow">GEOMETRIC ROTATING RING &middot; HERO SYNC</span>
+              <h2 class="section-title" id="orbital-heading">Explore the Collection</h2>
+            </div>
+
+            <div class="orbital-tabs" role="tablist" aria-label="Featured hero items">
+              <button type="button" class="orbital-tab is-active" role="tab" aria-selected="true" data-tab-index="0" data-product-id="hero-aether-iridescent" data-img-src="images/hero-shoe-lavender.png" data-anim="anim-spin-pop" data-title="Aether Runner 01 — Lavender Iridescent" data-category="Footwear" data-price="$245.00" data-old-price="$280.00" data-desc="Dual-density sculpted EVA midsole, translucent TPU heel cage, and seamless pearl-violet breathable knit upper.">
+                <img src="images/hero-shoe-lavender.png" alt="" class="orbital-tab-thumb" width="32" height="32">
+                <span>Iridescent Footwear</span>
+              </button>
+              <button type="button" class="orbital-tab" role="tab" aria-selected="false" data-tab-index="1" data-product-id="hero-aether-crimson" data-img-src="images/hero-shoe-red.png" data-anim="anim-swoop-in" data-title="Aether Runner 01 — Crimson Red" data-category="Footwear" data-price="$255.00" data-old-price="$290.00" data-desc="Numbered crimson red edition with ruby translucent stabilizer ribs and slate-charcoal sculpted outsole.">
+                <img src="images/hero-shoe-red.png" alt="" class="orbital-tab-thumb" width="32" height="32">
+                <span>Crimson Footwear</span>
+              </button>
+              <button type="button" class="orbital-tab" role="tab" aria-selected="false" data-tab-index="2" data-product-id="hero-watch-steel" data-img-src="images/hero-watch-silver.png" data-anim="anim-pendulum" data-title="Chrono Field Watch — 38mm Steel" data-category="Watches" data-price="$249.00" data-old-price="$295.00" data-desc="Bead-blasted 38mm stainless steel field watch with sapphire crystal, Swiss automatic movement, and ballistic nylon strap.">
+                <img src="images/hero-watch-silver.png" alt="" class="orbital-tab-thumb" width="32" height="32">
+                <span>Chronograph Watch</span>
+              </button>
+              <button type="button" class="orbital-tab" role="tab" aria-selected="false" data-tab-index="3" data-product-id="hero-apparel-sand" data-img-src="images/hero-apparel-stone.png" data-anim="anim-glide-tilt" data-title="Everyday Overshirt — Stone" data-category="Apparel" data-price="$235.00" data-old-price="$265.00" data-desc="A versatile stone cotton overshirt with a relaxed fit, clean lines, and considered everyday construction.">
+                <img src="images/hero-apparel-stone.png" alt="" class="orbital-tab-thumb" width="32" height="32">
+                <span>Stone Overshirt</span>
+              </button>
+              <button type="button" class="orbital-tab" role="tab" aria-selected="false" data-tab-index="4" data-product-id="hero-headphones-titanium" data-img-src="images/hero-headphones-violet.png" data-anim="anim-ripple-float" data-title="Studio Reference Cans — Violet" data-category="Audio" data-price="$199.00" data-old-price="$240.00" data-desc="Aerospace-finished violet headphones with 50mm planar magnetic drivers and acoustic memory-foam earcups.">
+                <img src="images/hero-headphones-violet.png" alt="" class="orbital-tab-thumb" width="32" height="32">
+                <span>Studio Headphones</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="orbital-stage-layout">
+            <div class="orbital-ring-stage" id="orbital-ring-stage" tabindex="0" aria-label="Geometric rotating circular showcase. Hover or tap to bloom orbiting thumbnails.">
+              <div class="orbital-arc-ring" aria-hidden="true"></div>
+              <div class="orbital-tick-ring" aria-hidden="true"></div>
+              <div class="orbital-compass-ring" id="orbital-compass-ring" aria-hidden="true">
+                <span class="diamond-marker diamond-north"></span>
+                <span class="diamond-marker diamond-east"></span>
+                <span class="diamond-marker diamond-south"></span>
+                <span class="diamond-marker diamond-west"></span>
+              </div>
+              <div class="orbital-center-glow" aria-hidden="true"></div>
+              <img src="images/hero-shoe-lavender.png" alt="Aether Runner 01 Lavender Iridescent" class="orbital-center-img anim-spin-pop" id="orbital-center-img" width="380" height="380">
+
+              <div class="orbital-satellites" id="orbital-satellites">
+                <button type="button" class="orbit-node orbit-node-1" data-orbit-src="images/orbit-1.png" data-anim="anim-spin-pop" data-product-id="hero-aether-iridescent" data-title="Aether Runner 01 — Knit Profile" data-category="Footwear" data-price="$245.00" data-old-price="$280.00" data-desc="Close-up pearl-violet engineered knit upper with translucent side stabilizer ribs." aria-label="Inspect Aether Runner Knit Profile, $245.00">
+                  <span class="orbit-node-upright">
+                    <img src="images/orbit-1.png" alt="Aether Runner Knit Profile" class="orbit-node-img" width="64" height="64">
+                  </span>
+                </button>
+                <button type="button" class="orbit-node orbit-node-2" data-orbit-src="images/orbit-2.png" data-anim="anim-swoop-in" data-product-id="hero-aether-crimson" data-title="Aether Runner 01 — Crimson Edition" data-category="Footwear" data-price="$255.00" data-old-price="$290.00" data-desc="Limited crimson red edition with ruby translucent overlays and slate tread." aria-label="Inspect Crimson Edition, $255.00">
+                  <span class="orbit-node-upright">
+                    <img src="images/orbit-2.png" alt="Crimson Edition" class="orbit-node-img" width="64" height="64">
+                  </span>
+                </button>
+                <button type="button" class="orbit-node orbit-node-3" data-orbit-src="images/orbit-3.png" data-anim="anim-spin-pop" data-product-id="p-shoe-02" data-title="Strata Knit Runner — Cobalt" data-category="Footwear" data-price="$220.00" data-old-price="$250.00" data-desc="Chalk-white sculpted trainer reinforced with cobalt torsion shank." aria-label="Inspect Strata Knit Runner, $220.00">
+                  <span class="orbit-node-upright">
+                    <img src="images/orbit-3.png" alt="Strata Knit Runner" class="orbit-node-img" width="64" height="64">
+                  </span>
+                </button>
+                <button type="button" class="orbit-node orbit-node-4" data-orbit-src="images/orbit-4.png" data-anim="anim-pendulum" data-product-id="p-handheld-01" data-title="Pocket Console M1 — Slate" data-category="Audio" data-price="$189.00" data-old-price="$215.00" data-desc="Anodized slate aluminum retro console with laminated IPS display." aria-label="Inspect Pocket Console M1, $189.00">
+                  <span class="orbit-node-upright">
+                    <img src="images/orbit-4.png" alt="Pocket Console M1" class="orbit-node-img" width="64" height="64">
+                  </span>
+                </button>
+                <button type="button" class="orbit-node orbit-node-5" data-orbit-src="images/orbit-5.png" data-anim="anim-pendulum" data-product-id="hero-watch-steel" data-title="Chrono Field Watch — Steel" data-category="Watches" data-price="$249.00" data-old-price="$295.00" data-desc="Brushed steel 38mm field watch with sapphire crystal and nylon strap." aria-label="Inspect Chrono Field Watch, $249.00">
+                  <span class="orbit-node-upright">
+                    <img src="images/orbit-5.png" alt="Chrono Field Watch" class="orbit-node-img" width="64" height="64">
+                  </span>
+                </button>
+                <button type="button" class="orbit-node orbit-node-6" data-orbit-src="images/orbit-6.png" data-anim="anim-glide-tilt" data-product-id="hero-apparel-sand" data-title="Everyday Overshirt — Stone" data-category="Apparel" data-price="$235.00" data-old-price="$265.00" data-desc="A versatile stone cotton overshirt with a relaxed fit and considered everyday construction." aria-label="Inspect Everyday Overshirt Stone, $235.00">
+                  <span class="orbit-node-upright">
+                    <img src="images/orbit-6.png" alt="Everyday Overshirt Stone" class="orbit-node-img" width="64" height="64">
+                  </span>
+                </button>
+                <button type="button" class="orbit-node orbit-node-7" data-orbit-src="images/orbit-7.png" data-anim="anim-ripple-float" data-product-id="hero-headphones-titanium" data-title="Studio Reference Cans — Violet" data-category="Audio" data-price="$199.00" data-old-price="$240.00" data-desc="Wireless planar-magnetic studio headphones with a violet finish and acoustic memory-foam earcups." aria-label="Inspect Studio Reference Cans, $199.00">
+                  <span class="orbit-node-upright">
+                    <img src="images/orbit-7.png" alt="Studio Reference Cans" class="orbit-node-img" width="64" height="64">
+                  </span>
+                </button>
+                <button type="button" class="orbit-node orbit-node-8" data-orbit-src="images/orbit-8.png" data-anim="anim-swoop-in" data-product-id="p-synth-07" data-title="Tactile Macro Synth" data-category="Audio" data-price="$145.00" data-old-price="$175.00" data-desc="Compact aluminum 16-key studio synth and tactile desk macro controller." aria-label="Inspect Tactile Macro Synth, $145.00">
+                  <span class="orbit-node-upright">
+                    <img src="images/orbit-8.png" alt="Tactile Macro Synth" class="orbit-node-img" width="64" height="64">
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="orbital-info-panel" id="orbital-info-panel">
+              <span class="orbital-angle-badge" id="orbital-angle-badge">Hover ring to bloom 8 items &middot; Click any satellite to preview</span>
+              <h3 class="orbital-product-title" id="orbital-product-title">Aether Runner 01 — Lavender Iridescent</h3>
+              <div class="orbital-price-row">
+                <span class="orbital-product-price" id="orbital-product-price">$245.00</span>
+                <span class="orbital-old-price" id="orbital-old-price">$280.00</span>
+                <span class="orbital-product-category" id="orbital-product-category">Footwear</span>
+              </div>
+              <p class="orbital-product-specs" id="orbital-product-specs">
+                Dual-density sculpted EVA midsole, translucent TPU heel cage, and seamless pearl-violet breathable knit upper.
+              </p>
+              <div class="orbital-actions">
+                <button type="button" class="btn-crimson" id="orbital-add-btn">Add to Cart</button>
+                <button type="button" class="btn-outline-dark" id="orbital-qv-btn">Full Details</button>
+                <button type="button" class="btn-outline-dark orbital-bloom-toggle" id="orbital-bloom-toggle" aria-expanded="false">Bloom Orbit</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews-faq" aria-labelledby="reviews-heading">
+      <div class="container">
+        <header class="reviews-header">
+          <span class="section-eyebrow">VERIFIED COMMUNITY &amp; CONCIERGE DESK</span>
+          <h2 class="section-title" id="reviews-heading">Real Stories &amp; Instant Product Answers</h2>
+        </header>
+
+        <div class="review-concierge-grid">
+          <section class="review-story-stage" aria-labelledby="review-stories-heading">
+            <div class="review-stage-heading">
+              <span class="review-stage-kicker">VERIFIED BUYER STORIES</span>
+              <h3 id="review-stories-heading">Loved in real life</h3>
+              <p>First-hand notes from the VELORA community.</p>
+            </div>
+
+            <div class="review-card-stack" id="review-card-stack" aria-label="Customer story cards" aria-live="polite">
+              <article class="review-deck-card is-active" data-review-card data-story-index="0" data-depth="0">
+                <span class="review-quote-mark" aria-hidden="true">&ldquo;</span>
+                <span class="review-deck-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                <h4>Comfort that holds up all day</h4>
+                <p>My Aether runners feel light from the first wear, and the lavender finish looks even better in person. The fit guide was right on.</p>
+                <div class="review-deck-author"><img src="images/reviewer-1.jpg" alt="" width="52" height="52"><span><strong>Ananya R.</strong><small>Verified buyer</small></span></div>
+                <span class="review-purchased-pill">PURCHASED: AETHER RUNNER 01</span>
+                <button type="button" class="review-helpful-btn" data-helpful-count="38" aria-pressed="false">Helpful (<span>38</span>)</button>
+                <button type="button" class="review-card-select" data-review-select="0" aria-label="Show Ananya's story" hidden></button>
+              </article>
+
+              <article class="review-deck-card" data-review-card data-story-index="1" data-depth="1">
+                <span class="review-quote-mark" aria-hidden="true">&ldquo;</span>
+                <span class="review-deck-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                <h4>Thoughtful details, excellent finish</h4>
+                <p>The Chrono Field is comfortable, easy to read, and beautifully finished. It arrived securely packed and ready to wear.</p>
+                <div class="review-deck-author"><img src="images/reviewer-2.jpg" alt="" width="52" height="52"><span><strong>Marcus L.</strong><small>Verified buyer</small></span></div>
+                <span class="review-purchased-pill">PURCHASED: CHRONO FIELD WATCH</span>
+                <button type="button" class="review-helpful-btn" data-helpful-count="24" aria-pressed="false">Helpful (<span>24</span>)</button>
+                <button type="button" class="review-card-select" data-review-select="1" aria-label="Show Marcus's story"></button>
+              </article>
+
+              <article class="review-deck-card" data-review-card data-story-index="2" data-depth="2">
+                <span class="review-quote-mark" aria-hidden="true">&ldquo;</span>
+                <span class="review-deck-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                <h4>Clear sound, all-day comfort</h4>
+                <p>The studio headphones sound detailed without feeling harsh, and the padded cups stay comfortable through long work sessions.</p>
+                <div class="review-deck-author"><img src="images/reviewer-3.jpg" alt="" width="52" height="52"><span><strong>Priya S.</strong><small>Verified buyer</small></span></div>
+                <span class="review-purchased-pill">PURCHASED: STUDIO REFERENCE CANS</span>
+                <button type="button" class="review-helpful-btn" data-helpful-count="31" aria-pressed="false">Helpful (<span>31</span>)</button>
+                <button type="button" class="review-card-select" data-review-select="2" aria-label="Show Priya's story"></button>
+              </article>
+
+              <article class="review-deck-card" data-review-card data-story-index="3" data-depth="3">
+                <span class="review-quote-mark" aria-hidden="true">&ldquo;</span>
+                <span class="review-deck-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                <h4>Made for an everyday rotation</h4>
+                <p>The overshirt is soft, structured, and easy to layer. The stone shade works with almost everything I own.</p>
+                <div class="review-deck-author"><img src="images/reviewer-4.jpg" alt="" width="52" height="52"><span><strong>Leo M.</strong><small>Verified buyer</small></span></div>
+                <span class="review-purchased-pill">PURCHASED: EVERYDAY OVERSHIRT</span>
+                <button type="button" class="review-helpful-btn" data-helpful-count="19" aria-pressed="false">Helpful (<span>19</span>)</button>
+                <button type="button" class="review-card-select" data-review-select="3" aria-label="Show Leo's story"></button>
+              </article>
+
+              <article class="review-deck-card" data-review-card data-story-index="4" data-depth="4">
+                <span class="review-quote-mark" aria-hidden="true">&ldquo;</span>
+                <span class="review-deck-stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                <h4>A smooth order from start to finish</h4>
+                <p>The sizing notes were clear, delivery was quick, and the product feels every bit as considered as it looks.</p>
+                <div class="review-deck-author"><img src="images/reviewer-5.jpg" alt="" width="52" height="52"><span><strong>Jules T.</strong><small>Verified buyer</small></span></div>
+                <span class="review-purchased-pill">PURCHASED: CRIMSON AETHER</span>
+                <button type="button" class="review-helpful-btn" data-helpful-count="16" aria-pressed="false">Helpful (<span>16</span>)</button>
+                <button type="button" class="review-card-select" data-review-select="4" aria-label="Show Jules's story"></button>
+              </article>
+            </div>
+
+            <div class="review-single-indicator">
+              <span class="review-indicator-counter" id="review-deck-counter">01 / 05</span>
+              <div class="review-progress-track" aria-hidden="true">
+                <span class="review-progress-fill" id="review-progress-fill"></span>
+              </div>
+            </div>
+
+            <div class="review-deck-controls">
+              <button type="button" class="review-arrow-btn" id="review-prev-btn" aria-label="Previous story">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button type="button" class="review-next-btn" id="review-next-btn">Next Story <span aria-hidden="true">&rarr;</span></button>
+              <button type="button" class="review-write-btn" id="review-write-open">Write a Review</button>
+            </div>
+          </section>
+
+          <aside class="concierge-terminal" aria-labelledby="concierge-heading">
+            <div class="concierge-top-bar">
+              <div class="concierge-terminal-header">
+                <span class="concierge-terminal-eyebrow">VELORA CONCIERGE</span>
+                <h3 id="concierge-heading">A little clarity, instantly.</h3>
+              </div>
+
+              <div class="concierge-search-wrap">
+                <label for="concierge-search-input" class="visually-hidden">Filter concierge questions</label>
+                <input type="search" id="concierge-search-input" class="concierge-search-input" placeholder="Search warranty, sizing, delivery..." autocomplete="off">
+              </div>
+            </div>
+
+            <div class="concierge-rail-split">
+              <div class="concierge-vertical-rail" id="concierge-questions" role="group" aria-label="Numbered policy topics">
+                <button type="button" class="concierge-question is-active" data-question-id="warranty" data-question-topic="care" aria-pressed="true">
+                  <span class="concierge-rail-num">01</span>
+                  <span class="concierge-rail-label">Warranty Coverage</span>
+                </button>
+                <button type="button" class="concierge-question" data-question-id="footwear-care" data-question-topic="care" aria-pressed="false">
+                  <span class="concierge-rail-num">02</span>
+                  <span class="concierge-rail-label">Footwear Care Guide</span>
+                </button>
+                <button type="button" class="concierge-question" data-question-id="watch-care" data-question-topic="care" aria-pressed="false">
+                  <span class="concierge-rail-num">03</span>
+                  <span class="concierge-rail-label">Watch &amp; Seal Care</span>
+                </button>
+                <button type="button" class="concierge-question" data-question-id="delivery" data-question-topic="shipping" aria-pressed="false">
+                  <span class="concierge-rail-num">04</span>
+                  <span class="concierge-rail-label">Express Courier Dispatch</span>
+                </button>
+                <button type="button" class="concierge-question" data-question-id="size-swap" data-question-topic="shipping" aria-pressed="false">
+                  <span class="concierge-rail-num">05</span>
+                  <span class="concierge-rail-label">Complimentary Size Swaps</span>
+                </button>
+              </div>
+
+              <div class="concierge-answer-screen" id="concierge-answer-screen" aria-live="polite">
+                <span class="concierge-answer-label">INSTANT ANSWER</span>
+                <h4 id="concierge-answer-question">What warranty is included?</h4>
+                <p id="concierge-answer-text">Eligible products include a one-year limited warranty covering manufacturing defects. Product-specific terms are listed with each item.</p>
+                <div class="concierge-stat-badges" id="concierge-answer-stats">
+                  <span class="concierge-stat-badge">1-Year Coverage</span>
+                  <span class="concierge-stat-badge">Serialized Guarantee</span>
+                </div>
+                <div class="concierge-spotlight-footer">
+                  <button type="button" class="concierge-modal-trigger" id="concierge-contact-btn">Contact Concierge &rarr;</button>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-section" id="trust-section" aria-label="Service Guarantees">
+      <div class="container">
+        <div class="trust-grid">
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13"></rect>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </span>
+            <div class="trust-copy">
+              <h3 class="trust-title">Free Express Shipping</h3>
+              <p class="trust-desc">Insured 2-day courier delivery on every order over $150.</p>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="1 4 1 10 7 10"></polyline>
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+              </svg>
+            </span>
+            <div class="trust-copy">
+              <h3 class="trust-title">30-Day Easy Returns</h3>
+              <p class="trust-desc">Prepaid return labels and instant exchanges with zero restocking fees.</p>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </span>
+            <div class="trust-copy">
+              <h3 class="trust-title">Authenticity Guaranteed</h3>
+              <p class="trust-desc">Serialized studio hardware and verified batch provenance on every box.</p>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </span>
+            <div class="trust-copy">
+              <h3 class="trust-title">24/7 Customer Support</h3>
+              <p class="trust-desc">Direct specialist support for sizing, firmware, and warranty care.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-spotlight-band">
+        <div class="footer-brand-col">
+          <a href="#top" class="footer-logo-lockup" aria-label="VELORA Home">
+            <span class="site-logo-orbit footer-logo-orbit" aria-hidden="true">
+              <img src="images/velora-logo-footer.png" alt="VELORA Footer Logo" class="footer-logo-img" width="54" height="54">
+            </span>
+            <span class="footer-logo-divider" aria-hidden="true"></span>
+            <span class="footer-logo-text">
+              <strong class="footer-logo-title">VELORA<span class="footer-logo-dot" aria-hidden="true"></span></strong>
+              <small class="footer-logo-sub">VELORA &bull; STUDIO EDITION</small>
+            </span>
+          </a>
+          <p class="footer-summary">
+            Multi-category lavender-atelier storefront crafting sculpted footwear, chronograph watches, technical apparel, and wireless studio audio.
+          </p>
+        </div>
+
+        <div class="footer-newsletter-col">
+          <h3 class="footer-heading">VIP Newsletter &amp; Early Access</h3>
+          <p class="footer-newsletter-copy">Unlock 15% off your first studio order plus early serialized drop alerts.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label for="newsletter-email" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletter-email" class="newsletter-input" placeholder="you@domain.com" required>
+            <button type="submit" class="newsletter-btn">Join &amp; Get 15% Off</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletter-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Shop Categories</h3>
+          <ul class="footer-list">
+            <li><a href="shop.html?category=Footwear" class="footer-link">Footwear</a></li>
+            <li><a href="shop.html?category=Watches" class="footer-link">Chronograph Watches</a></li>
+            <li><a href="shop.html?category=Apparel" class="footer-link">Apparel &amp; Outerwear</a></li>
+            <li><a href="shop.html?category=Audio" class="footer-link">Studio Audio</a></li>
+            <li><a href="offers.html" class="footer-link">Today's Offers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Customer Concierge</h3>
+          <ul class="footer-list">
+            <li><a href="support-faq.html" class="footer-link">Shipping &amp; Delivery</a></li>
+            <li><a href="support-faq.html" class="footer-link">Returns &amp; Size Swaps</a></li>
+            <li><a href="support-faq.html#size-guides" class="footer-link">Sizing &amp; Fit Guide</a></li>
+            <li><a href="support-faq.html#contact-concierge" class="footer-link">24/7 Studio Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Brand &amp; Craft</h3>
+          <ul class="footer-list">
+            <li><a href="shop.html" class="footer-link">Explore the Collection</a></li>
+            <li><a href="about-craft.html" class="footer-link">About the Studio</a></li>
+            <li><a href="wishlist-account.html" class="footer-link">Wishlist &amp; Account</a></li>
+            <li><a href="cart-checkout.html" class="footer-link">Full Bag &amp; Checkout</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Quick Actions</h3>
+          <ul class="footer-list">
+            <li><a href="offers.html" class="footer-link">Flash Deals &amp; Kits</a></li>
+            <li><button type="button" class="footer-link footer-feedback-link" data-open-welcome>Welcome Gift (WELCOME15)</button></li>
+            <li><button type="button" class="footer-link footer-feedback-link" data-open-wheel>Spin &amp; Win Wheel</button></li>
+            <li><button type="button" class="footer-link footer-feedback-link" id="exit-thanks-open">Leave Feedback / Thank You</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">&copy; 2026 VELORA Studio Goods Inc. All rights reserved.</p>
+        <div class="payment-badges" aria-label="Accepted payment methods">
+          <span class="payment-pill">VISA</span>
+          <span class="payment-pill">MASTERCARD</span>
+          <span class="payment-pill">AMEX</span>
+          <span class="payment-pill">APPLE PAY</span>
+          <span class="payment-pill">SHOP PAY</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-title">Menu</span>
+      <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile Categories">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="shop.html" class="mobile-nav-link">Shop All</a>
+      <a href="shop.html?category=Footwear" class="mobile-nav-link">Footwear</a>
+      <a href="shop.html?category=Watches" class="mobile-nav-link">Watches</a>
+      <a href="shop.html?category=Apparel" class="mobile-nav-link">Apparel</a>
+      <a href="shop.html?category=Audio" class="mobile-nav-link">Audio</a>
+      <a href="offers.html" class="mobile-nav-link mobile-nav-link-deals">Today's Offers</a>
+      <a href="cart-checkout.html" class="mobile-nav-link">Bag &amp; Checkout</a>
+      <a href="wishlist-account.html" class="mobile-nav-link">Wishlist &amp; Account</a>
+      <a href="about-craft.html" class="mobile-nav-link">Studio Craft</a>
+      <a href="support-faq.html" class="mobile-nav-link">Concierge &amp; FAQ</a>
+      <button type="button" class="mobile-nav-link mobile-welcome-link" data-open-welcome>Welcome Gift</button>
+      <button type="button" class="mobile-nav-link mobile-spin-link" data-open-wheel>
+        <img src="images/spin-wheel-badge.png" alt="" class="spin-trigger-icon" width="20" height="20">
+        <span>Spin &amp; Win</span>
+      </button>
+    </nav>
+  </aside>
+
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="cart-drawer-title">Your Bag (<span id="cart-drawer-count">0</span>)</h2>
+      <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Close shopping cart">&times;</button>
+    </div>
+
+    <div class="shipping-meter" id="shipping-meter">
+      <p class="shipping-meter-text" id="shipping-meter-text">Add $150.00 more for Free Express Shipping</p>
+      <div class="shipping-track">
+        <div class="shipping-fill" id="shipping-fill"></div>
+      </div>
+    </div>
+
+    <div class="cart-items-body" id="cart-items-body"></div>
+
+    <div class="cart-footer" id="cart-footer">
+    <div class="cart-coupon-vault">
+      <div class="coupon-vault-header">
+        <h3 class="coupon-vault-title">Available Coupons</h3>
+        <button type="button" class="coupon-clear-btn" id="coupon-clear-btn" hidden>Remove Active</button>
+      </div>
+      <div class="saved-coupons" id="saved-coupons" aria-label="Available coupons"></div>
+      <form class="cart-coupon-form" id="cart-coupon-form">
+        <label class="visually-hidden" for="cart-coupon-input">Enter coupon code</label>
+        <input class="cart-coupon-input" id="cart-coupon-input" type="text" placeholder="Enter coupon code" autocomplete="off">
+        <button class="cart-coupon-apply" type="submit">Apply</button>
+      </form>
+      <p class="coupon-feedback" id="coupon-feedback" aria-live="polite"></p>
+    </div>
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">$0.00</strong>
+      </div>
+    <div class="cart-summary-row cart-discount-row" id="cart-discount-row">
+      <span id="cart-discount-label">Savings</span>
+      <strong id="cart-discount-value">$0.00</strong>
+    </div>
+      <div class="cart-summary-row cart-summary-muted">
+        <span>Shipping</span>
+        <span id="cart-shipping-label">Calculated at checkout</span>
+      </div>
+    <div class="cart-summary-row cart-total-row">
+      <span>Total</span>
+      <strong id="cart-total">$0.00</strong>
+    </div>
+      <button type="button" class="btn-crimson btn-full" id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="quick-view-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close-btn" id="qv-close-btn" aria-label="Close quick view">&times;</button>
+      <div class="qv-grid">
+        <div class="qv-media-box">
+          <img src="images/hero-shoe-lavender.png" alt="" class="qv-image" id="qv-image" width="420" height="420">
+        </div>
+        <div class="qv-details">
+          <span class="qv-category" id="qv-category">Footwear</span>
+          <h2 class="qv-title" id="qv-title">Product Title</h2>
+          <div class="qv-rating-row">
+            <span class="star-rating" id="qv-stars" aria-hidden="true"></span>
+            <span class="qv-reviews" id="qv-reviews"></span>
+          </div>
+          <div class="qv-price-row">
+            <span class="qv-price" id="qv-price">$0</span>
+            <span class="qv-mrp" id="qv-mrp" hidden>$0</span>
+          </div>
+          <p class="qv-description" id="qv-description"></p>
+          <div class="qv-qty-row">
+            <label for="qv-qty-value" class="qv-qty-label">Quantity</label>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn" id="qv-qty-minus" aria-label="Decrease quantity">&minus;</button>
+              <span class="qty-value" id="qv-qty-value">1</span>
+              <button type="button" class="qty-btn" id="qv-qty-plus" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+          <div class="qv-actions-stack">
+            <button type="button" class="btn-crimson btn-full is-active" id="qv-add-btn">Add to Cart</button>
+            <a href="product-detail.html" class="qv-detail-link" id="qv-detail-link">View Full Product Details &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="motion-modal" role="dialog" aria-modal="true" aria-labelledby="mm-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close-btn" id="mm-close-btn" aria-label="Close motion product modal">&times;</button>
+      <div class="qv-grid">
+        <div class="mm-video-stage is-video-fallback" id="mm-video-stage">
+          <video class="mm-video-player" id="mm-video-player" autoplay muted loop playsinline poster="images/offer-item-1.png">
+            <source id="mm-video-source" src="videos/offer-motion-1.mp4" type="video/mp4">
+          </video>
+          <div class="mm-kinetic-fallback" aria-hidden="true">
+            <span class="motion-ripple-ring"></span>
+            <img src="images/hero-shoe-lavender.png" alt="" class="mm-fallback-img motion-anim-float" id="mm-fallback-img">
+          </div>
+          <span class="motion-code-label" id="mm-code-label">IRIDESCENT &bull; 01</span>
+        </div>
+
+        <div class="qv-details">
+          <span class="qv-category" id="mm-category">Footwear</span>
+          <h2 class="qv-title" id="mm-title">Animated Product Title</h2>
+          <div class="qv-price-row">
+            <span class="qv-price" id="mm-price">$245</span>
+            <span class="qv-mrp" id="mm-mrp" hidden>$280</span>
+          </div>
+          <p class="qv-description" id="mm-description"></p>
+          <div class="mm-color-row" id="mm-color-options" role="group" aria-label="Color options"></div>
+          <div class="qv-qty-row">
+            <label for="mm-qty-value" class="qv-qty-label">Quantity</label>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn" id="mm-qty-minus" aria-label="Decrease quantity">&minus;</button>
+              <span class="qty-value" id="mm-qty-value">1</span>
+              <button type="button" class="qty-btn" id="mm-qty-plus" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+          <button type="button" class="btn-crimson btn-full is-active" id="mm-add-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="theater-modal-backdrop" id="cinema-theater-modal" role="dialog" aria-modal="true" aria-labelledby="theater-title" hidden>
+    <div class="theater-modal-shell">
+      <button type="button" class="theater-close-btn" id="theater-close-btn" aria-label="Close theater player">&times;</button>
+      <div class="theater-stage is-video-fallback" id="theater-stage">
+        <video class="theater-video-player" id="theater-video-player" autoplay muted loop playsinline poster="images/cinema-poster-1.jpg">
+          <source id="theater-video-source" src="videos/cinema-reel-1.mp4" type="video/mp4">
+        </video>
+        <div class="cinema-kinetic-stage" aria-hidden="true">
+          <span class="cinema-kinetic-glow"></span>
+          <img src="images/hero-shoe-lavender.png" alt="" class="theater-fallback-img motion-anim-float" id="theater-fallback-img">
+        </div>
+      </div>
+      <div class="theater-footer-bar">
+        <div>
+          <span class="cinema-material-tag" id="theater-material">Translucent TPU &amp; Knit</span>
+          <h2 class="theater-title" id="theater-title">Aether Runner 01 — Lavender Iridescent</h2>
+        </div>
+        <div class="cinema-live-cta">
+          <span class="theater-price" id="theater-price">$245.00</span>
+          <button type="button" class="btn-crimson" id="theater-add-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="account-modal" role="dialog" aria-modal="true" aria-labelledby="account-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-compact">
+      <button type="button" class="modal-close-btn" id="account-close-btn" aria-label="Close account modal">&times;</button>
+      <span class="section-eyebrow">VELORA ID</span>
+      <h2 class="qv-title" id="account-modal-title">Member &amp; Concierge Access</h2>
+      <p class="account-copy">Sign in to manage saved drops, track serialized dispatches, or message a VELORA specialist.</p>
+      <form class="account-form" id="account-form">
+        <label for="account-email" class="field-label">Email</label>
+        <input type="email" id="account-email" class="field-input" placeholder="alex@velora.studio" required>
+        <label for="account-order" class="field-label">Order ID (Optional)</label>
+        <input type="text" id="account-order" class="field-input" placeholder="MRD-84920">
+        <button type="submit" class="btn-crimson btn-full">Continue</button>
+      </form>
+      <p class="account-feedback" id="account-feedback" aria-live="polite"></p>
+      <a href="wishlist-account.html" class="qv-detail-link">Open Wishlist &amp; Orders Portal &rarr;</a>
+    </div>
+  </div>
+
+  <button type="button" class="floating-spin-trigger" data-open-wheel aria-label="Spin the Wheel and Win a Reward">
+    <img src="images/spin-wheel-badge.png" alt="Spin the Wheel" class="floating-spin-img" width="76" height="76">
+    <span class="floating-spin-pill">SPIN</span>
+  </button>
+
+  <section class="reward-backdrop" id="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-title" hidden>
+    <div class="welcome-card">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close welcome message">&times;</button>
+      <div class="welcome-art" aria-hidden="true">
+        <img src="images/spin-wheel-banner.png" alt="" class="welcome-banner-img" width="400" height="480">
+      </div>
+      <div class="welcome-copy">
+        <span class="section-eyebrow">A NOTE FROM THE VELORA ATELIER</span>
+        <h2 id="welcome-title">Welcome to VELORA — Crafted for Your Everyday</h2>
+        <p>We're glad you're here. Find considered pieces for everyday rituals, made to be kept close and worn often.</p>
+        <div class="welcome-coupon-pill"><span>FIRST VISIT GIFT</span><strong>WELCOME15</strong><b>15% OFF</b></div>
+        <button type="button" class="btn-crimson btn-full" id="welcome-copy-apply">Copy &amp; Apply to Cart</button>
+        <button type="button" class="welcome-spin-link" id="welcome-spin-btn">
+          <img src="images/spin-wheel-badge.png" alt="" class="spin-trigger-icon" width="20" height="20">
+          <span>Spin for Bonus Reward</span>
+        </button>
+        <button type="button" class="welcome-explore-btn" id="welcome-explore-btn">Start Exploring</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="reward-backdrop" id="wheel-modal" role="dialog" aria-modal="true" aria-labelledby="wheel-title" hidden>
+    <div class="reward-dialog wheel-dialog">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close Spin and Win">&times;</button>
+      <div class="wheel-confetti" id="wheel-confetti" aria-hidden="true"></div>
+
+      <div class="wheel-step wheel-step-spin" id="wheel-step-spin">
+        <span class="section-eyebrow">A LITTLE EXTRA, JUST FOR YOU</span>
+        <h2 id="wheel-title">Spin the Wheel &amp; Unlock Your Reward!</h2>
+        <p class="reward-dialog-copy">Tap the center button to spin for an instant storewide coupon code.</p>
+        <div class="wheel-stage">
+          <span class="wheel-pointer" aria-hidden="true"></span>
+          <div class="prize-wheel" id="prize-wheel" role="img" aria-label="Eight-slice coupon prize wheel">
+            <span class="wheel-segment-label" style="--slice-angle: 22.5deg">10% OFF</span>
+            <span class="wheel-segment-label" style="--slice-angle: 67.5deg">FREE SHIP</span>
+            <span class="wheel-segment-label" style="--slice-angle: 112.5deg">25% OFF</span>
+            <span class="wheel-segment-label" style="--slice-angle: 157.5deg">$20 CREDIT</span>
+            <span class="wheel-segment-label" style="--slice-angle: 202.5deg">15% OFF</span>
+            <span class="wheel-segment-label" style="--slice-angle: 247.5deg">MYSTERY GIFT</span>
+            <span class="wheel-segment-label" style="--slice-angle: 292.5deg">30% VIP</span>
+            <span class="wheel-segment-label" style="--slice-angle: 337.5deg">RETURNS+</span>
+          </div>
+          <button type="button" class="wheel-center-spin" id="wheel-spin-btn">SPIN NOW</button>
+        </div>
+      </div>
+
+      <div class="wheel-step wheel-step-win" id="wheel-step-win" aria-live="polite" hidden>
+        <img src="images/coupon-gift-box.png" alt="Reward Unlocked" class="wheel-win-gift-img" width="96" height="96">
+        <p class="wheel-result-label">REWARD UNLOCKED</p>
+        <h2 class="wheel-win-title">Congratulations! &#127881;</h2>
+        <p class="wheel-win-subtitle" id="wheel-result-title">You unlocked 25% OFF Crimson &amp; Signature Drops!</p>
+        <div class="wheel-coupon-ticket">
+          <span class="wheel-ticket-label">YOUR EXCLUSIVE CODE</span>
+          <code id="wheel-result-code">CRIMSON25</code>
+        </div>
+        <div class="wheel-win-actions">
+          <button type="button" class="btn-outline-dark" id="wheel-copy-btn">Copy Code</button>
+          <button type="button" class="btn-crimson" id="wheel-apply-shop-btn">Apply Coupon &amp; Shop Now</button>
+        </div>
+        <button type="button" class="wheel-spin-again-btn" id="wheel-spin-again-btn">Spin the Wheel Again</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="reward-backdrop" id="exit-thanks-modal" role="dialog" aria-modal="true" aria-labelledby="exit-thanks-title" hidden>
+    <div class="reward-dialog exit-thanks-dialog">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close thank-you message">&times;</button>
+      <span class="section-eyebrow">UNTIL NEXT TIME</span>
+      <h2 id="exit-thanks-title">Thank You for Visiting Us Today</h2>
+      <p class="reward-dialog-copy">Thanks for exploring the collection. Your unlocked reward will be here when you're ready.</p>
+      <div class="exit-coupon-reminder" id="exit-coupon-reminder">Your saved reward: <strong id="exit-coupon-code">WELCOME15</strong></div>
+      <fieldset class="visit-rating">
+        <legend>How was your visit?</legend>
+        <div class="visit-rating-options">
+          <button type="button" data-exit-rating="Loved It">Loved It</button>
+          <button type="button" data-exit-rating="Great Designs">Great Designs</button>
+          <button type="button" data-exit-rating="Will Return">Will Return</button>
+        </div>
+      </fieldset>
+      <p class="exit-rating-feedback" id="exit-rating-feedback" aria-live="polite"></p>
+      <button type="button" class="btn-crimson btn-full" id="exit-continue-btn">Continue Shopping</button>
+    </div>
+  </section>
+
+  <section class="reward-backdrop" id="review-write-modal" role="dialog" aria-modal="true" aria-labelledby="review-write-title" hidden>
+    <div class="reward-dialog review-write-dialog">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close review form">&times;</button>
+      <span class="section-eyebrow">YOUR EXPERIENCE MATTERS</span>
+      <h2 id="review-write-title">Write a Review</h2>
+      <form class="review-write-form" id="review-write-form">
+        <label for="reviewer-name">Your name</label>
+        <input id="reviewer-name" name="name" type="text" maxlength="60" required>
+        <label for="review-product">Product</label>
+        <select id="review-product" name="product" required>
+          <option value="Aether Runner 01">Aether Runner 01</option>
+          <option value="Chrono Field Watch">Chrono Field Watch</option>
+          <option value="Studio Reference Cans">Studio Reference Cans</option>
+          <option value="Everyday Overshirt">Everyday Overshirt</option>
+        </select>
+        <label for="review-message">Your story</label>
+        <textarea id="review-message" name="message" rows="4" maxlength="500" required></textarea>
+        <button type="submit" class="btn-crimson btn-full">Submit for Review</button>
+        <p class="review-write-feedback" id="review-write-feedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <div class="modal-backdrop flash-deal-backdrop" id="flash-deal-modal" role="dialog" aria-modal="true" aria-labelledby="fd-title" hidden>
+    <div class="modal-dialog flash-deal-dialog">
+      <button type="button" class="modal-close-btn" id="fd-close-btn" aria-label="Close flash deal popup">&times;</button>
+      <div class="fd-grid">
+        <div class="fd-media-stage is-video-fallback" id="fd-media-stage">
+          <span class="fd-timer-pill" id="fd-timer-pill">ENDS IN: 06h : 42m : 19s</span>
+          <video class="fd-video" id="fd-video" autoplay muted loop playsinline poster="images/offer-item-1.png">
+            <source id="fd-video-source" src="videos/offer-motion-1.mp4" type="video/mp4">
+          </video>
+          <img src="images/offer-item-1.png" alt="Flash Deal Object" class="fd-fallback-img" id="fd-fallback-img" width="280" height="280">
+        </div>
+        <div class="qv-details">
+          <span class="qv-category" id="fd-category">Footwear</span>
+          <h2 class="qv-title" id="fd-title">Aether Runner 01</h2>
+          <div class="qv-rating-row">
+            <span class="star-rating" id="fd-stars" aria-hidden="true"></span>
+            <span class="qv-reviews" id="fd-reviews"></span>
+          </div>
+          <div class="qv-price-row">
+            <span class="qv-price" id="fd-price">$168.00</span>
+            <span class="qv-mrp" id="fd-mrp">$240.00</span>
+          </div>
+          <div class="fd-stock-meter" id="fd-stock">Only 4 Left at This Flash Price</div>
+          <div class="fd-option-pills" id="fd-options" role="group" aria-label="Size or colorway selection"></div>
+          <div class="qv-actions-stack">
+            <button type="button" class="btn-crimson btn-full" id="fd-claim-btn">Claim Flash Deal &amp; Add to Cart</button>
+            <a href="product-detail.html" class="qv-detail-link" id="fd-detail-link">View Full Product Details &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

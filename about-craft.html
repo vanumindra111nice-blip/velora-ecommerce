@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA Craft &amp; Studio Story — VELORA</title>
+  <meta name="description" content="Discover the material engineering, serialized batch philosophy, and design pillars behind VELORA's multi-category collection.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-body">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <p class="announcement-text">VELORA Studio Dispatches &middot; Complimentary Express Shipping on orders over $150</p>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button class="icon-btn hamburger-btn" id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="index.html" class="site-logo-link" aria-label="VELORA Home">
+          <span class="site-logo-orbit" aria-hidden="true">
+            <img src="images/velora-logo-header.png" alt="VELORA Logo" class="site-logo-img" width="54" height="54">
+          </span>
+          <span class="site-logo-wordmark">
+            <span class="site-logo-title">VELORA<span class="site-logo-dot" aria-hidden="true"></span></span>
+            <span class="site-logo-sub">ATELIER</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="primary-nav" aria-label="Primary Categories">
+        <ul class="nav-list">
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="shop.html?category=Footwear" class="nav-link">Footwear</a></li>
+          <li><a href="shop.html?category=Watches" class="nav-link">Watches</a></li>
+          <li><a href="shop.html?category=Apparel" class="nav-link">Apparel</a></li>
+          <li><a href="shop.html?category=Audio" class="nav-link">Audio</a></li>
+          <li><a href="offers.html" class="nav-link nav-link-deals">Today's Offers</a></li>
+          <li><a href="about-craft.html" class="nav-link">Craft</a></li>
+          <li><a href="support-faq.html" class="nav-link">Support</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-form" id="header-search-form" role="search">
+          <label for="header-search-input" class="visually-hidden">Search products</label>
+          <span class="search-icon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="search" id="header-search-input" class="search-input" placeholder="Search footwear, watches, audio..." autocomplete="off">
+          <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Clear search" hidden>&times;</button>
+        </form>
+
+        <button type="button" class="header-welcome-btn" data-open-welcome aria-label="Reopen welcome gift">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 12v10H4V12"></path>
+            <path d="M2 7h20v5H2z"></path>
+            <path d="M12 22V7"></path>
+            <path d="M12 7H7.5a2.5 2.5 0 1 1 2.5-2.5V7Z"></path>
+            <path d="M12 7h4.5a2.5 2.5 0 1 0-2.5-2.5V7Z"></path>
+          </svg>
+        </button>
+        <button type="button" class="header-spin-btn" data-open-wheel>
+          <img src="images/spin-wheel-badge.png" alt="Spin and Win" class="spin-trigger-icon" width="22" height="22">
+          <span>Spin &amp; Win</span>
+        </button>
+
+        <button class="icon-btn account-btn" id="account-open-btn" type="button" aria-label="Account and orders">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button class="cart-trigger-btn" id="cart-open-btn" type="button" aria-label="Open shopping cart" aria-controls="cart-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="cart-count-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="subpage-main">
+    <section class="subpage-hero">
+      <div class="subpage-hero-inner">
+        <div class="subpage-hero-copy-col">
+          <nav class="subpage-breadcrumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Studio Craft</span>
+          </nav>
+          <h1 class="subpage-hero-title">Designed to Be Held, Worn &amp; Kept Close</h1>
+          <p class="subpage-hero-copy">Inside the VELORA atelier: serialized batch precision across four physical-product disciplines.</p>
+          <div class="subpage-hero-meta">
+            <a href="shop.html" class="btn-crimson">Explore All Releases</a>
+            <a href="support-faq.html" class="btn-outline-dark">Material Care &amp; FAQ</a>
+          </div>
+        </div>
+        <div class="subpage-hero-visual">
+          <div class="subpage-hero-halo">
+            <img src="images/hero-headphones-violet.png" alt="Studio Reference Planar" class="subpage-hero-img" width="176" height="176">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="subpage-container">
+      <section aria-label="Four Material Pillars">
+        <span class="section-eyebrow">FOUR DISCIPLINES</span>
+        <h2 class="section-title">Material Architecture Across Every Category</h2>
+
+        <div class="craft-pillars-grid">
+          <article class="craft-pillar-card">
+            <img src="images/hero-shoe-lavender.png" alt="Sculpted Footwear" width="220" height="170">
+            <span class="product-category-tag">Footwear</span>
+            <h3>Translucent TPU &amp; Knit</h3>
+            <p class="qv-description">Breathable mono-filament weaves fused over dual-density cushioning pods with serialized heel badges.</p>
+          </article>
+
+          <article class="craft-pillar-card">
+            <img src="images/hero-watch-silver.png" alt="Chronograph Watches" width="220" height="170">
+            <span class="product-category-tag">Timepieces</span>
+            <h3>316L &amp; Domed Sapphire</h3>
+            <p class="qv-description">Bead-blasted stainless housings sealed to 10ATM around Swiss automatic calibers and quick-swap straps.</p>
+          </article>
+
+          <article class="craft-pillar-card">
+            <img src="images/hero-apparel-stone.png" alt="Apparel and Outerwear" width="220" height="170">
+            <span class="product-category-tag">Apparel</span>
+            <h3>290 GSM Enzyme Cotton</h3>
+            <p class="qv-description">Structured everyday overshirts tailored with gusseted movement and concealed matte hardware.</p>
+          </article>
+
+          <article class="craft-pillar-card">
+            <img src="images/hero-headphones-violet.png" alt="Studio Audio" width="220" height="170">
+            <span class="product-category-tag">Audio</span>
+            <h3>Anodized Planar Acoustics</h3>
+            <p class="qv-description">50mm custom planar diaphragms housed in CNC aluminum cups with lossless USB-C studio monitoring.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="acc-section-block" aria-label="Studio Milestones">
+        <span class="section-eyebrow">CHRONICLE</span>
+        <h2 class="section-title">How Every Serialized Batch Ships</h2>
+
+        <div class="craft-timeline">
+          <article class="craft-milestone">
+            <span class="craft-milestone-year">PHASE 01 &middot; PROTOTYPING</span>
+            <h3>Studio Ergonomics &amp; Fit Calibration</h3>
+            <p class="qv-description">Over 40 wear-test cycles refine last curves, strap lugs, and acoustic clamp pressure prior to tooling.</p>
+          </article>
+
+          <article class="craft-milestone">
+            <span class="craft-milestone-year">PHASE 02 &middot; PRODUCTION</span>
+            <h3>Small-Batch Numbered Finishing</h3>
+            <p class="qv-description">Limited capsules produce fewer than 1,500 units per colorway so pigments and finishes stay consistent.</p>
+          </article>
+
+          <article class="craft-milestone">
+            <span class="craft-milestone-year">PHASE 03 &middot; DISPATCH</span>
+            <h3>Direct Insured Studio Fulfillment</h3>
+            <p class="qv-description">Each box undergoes optical inspection and leaves with 30-day size exchange and 1-year coverage.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-spotlight-band">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-logo-lockup" aria-label="VELORA Home">
+            <span class="site-logo-orbit footer-logo-orbit" aria-hidden="true">
+              <img src="images/velora-logo-footer.png" alt="VELORA Footer Logo" class="footer-logo-img" width="54" height="54">
+            </span>
+            <span class="footer-logo-divider" aria-hidden="true"></span>
+            <span class="footer-logo-text">
+              <strong class="footer-logo-title">VELORA<span class="footer-logo-dot" aria-hidden="true"></span></strong>
+              <small class="footer-logo-sub">VELORA &bull; STUDIO EDITION</small>
+            </span>
+          </a>
+          <p class="footer-summary">
+            Multi-category lavender-atelier storefront crafting sculpted footwear, chronograph watches, technical apparel, and wireless studio audio.
+          </p>
+        </div>
+
+        <div class="footer-newsletter-col">
+          <h3 class="footer-heading">VIP Newsletter &amp; Early Access</h3>
+          <p class="footer-newsletter-copy">Unlock 15% off your first studio order plus early serialized drop alerts.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label for="newsletter-email" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletter-email" class="newsletter-input" placeholder="you@domain.com" required>
+            <button type="submit" class="newsletter-btn">Join &amp; Get 15% Off</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletter-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Shop Categories</h3>
+          <ul class="footer-list">
+            <li><a href="shop.html?category=Footwear" class="footer-link">Footwear</a></li>
+            <li><a href="shop.html?category=Watches" class="footer-link">Chronograph Watches</a></li>
+            <li><a href="shop.html?category=Apparel" class="footer-link">Apparel &amp; Outerwear</a></li>
+            <li><a href="shop.html?category=Audio" class="footer-link">Studio Audio</a></li>
+            <li><a href="offers.html" class="footer-link">Today's Offers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Customer Concierge</h3>
+          <ul class="footer-list">
+            <li><a href="support-faq.html" class="footer-link">Shipping &amp; Delivery</a></li>
+            <li><a href="support-faq.html" class="footer-link">Returns &amp; Size Swaps</a></li>
+            <li><a href="support-faq.html#size-guides" class="footer-link">Sizing &amp; Fit Guide</a></li>
+            <li><a href="support-faq.html#contact-concierge" class="footer-link">24/7 Studio Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Brand &amp; Craft</h3>
+          <ul class="footer-list">
+            <li><a href="shop.html" class="footer-link">Explore the Collection</a></li>
+            <li><a href="about-craft.html" class="footer-link">About the Studio</a></li>
+            <li><a href="wishlist-account.html" class="footer-link">Wishlist &amp; Account</a></li>
+            <li><a href="cart-checkout.html" class="footer-link">Full Bag &amp; Checkout</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Quick Actions</h3>
+          <ul class="footer-list">
+            <li><a href="offers.html" class="footer-link">Flash Deals &amp; Kits</a></li>
+            <li><button type="button" class="footer-link footer-feedback-link" data-open-welcome>Welcome Gift (WELCOME15)</button></li>
+            <li><button type="button" class="footer-link footer-feedback-link" data-open-wheel>Spin &amp; Win Wheel</button></li>
+            <li><button type="button" class="footer-link footer-feedback-link" id="exit-thanks-open">Leave Feedback / Thank You</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright-text">&copy; 2026 VELORA Studio Goods Inc. All rights reserved.</p>
+        <div class="payment-badges" aria-label="Accepted payment methods">
+          <span class="payment-pill">VISA</span>
+          <span class="payment-pill">MASTERCARD</span>
+          <span class="payment-pill">AMEX</span>
+          <span class="payment-pill">APPLE PAY</span>
+          <span class="payment-pill">SHOP PAY</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-title">Menu</span>
+      <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile Categories">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="shop.html" class="mobile-nav-link">Shop All</a>
+      <a href="shop.html?category=Footwear" class="mobile-nav-link">Footwear</a>
+      <a href="shop.html?category=Watches" class="mobile-nav-link">Watches</a>
+      <a href="shop.html?category=Apparel" class="mobile-nav-link">Apparel</a>
+      <a href="shop.html?category=Audio" class="mobile-nav-link">Audio</a>
+      <a href="offers.html" class="mobile-nav-link mobile-nav-link-deals">Today's Offers</a>
+      <a href="cart-checkout.html" class="mobile-nav-link">Bag &amp; Checkout</a>
+      <a href="wishlist-account.html" class="mobile-nav-link">Wishlist &amp; Account</a>
+      <a href="about-craft.html" class="mobile-nav-link">Studio Craft</a>
+      <a href="support-faq.html" class="mobile-nav-link">Concierge &amp; FAQ</a>
+      <button type="button" class="mobile-nav-link mobile-welcome-link" data-open-welcome>Welcome Gift</button>
+      <button type="button" class="mobile-nav-link mobile-spin-link" data-open-wheel>
+        <img src="images/spin-wheel-badge.png" alt="" class="spin-trigger-icon" width="20" height="20">
+        <span>Spin &amp; Win</span>
+      </button>
+    </nav>
+  </aside>
+
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="cart-drawer-title">Your Bag (<span id="cart-drawer-count">0</span>)</h2>
+      <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Close shopping cart">&times;</button>
+    </div>
+
+    <div class="shipping-meter" id="shipping-meter">
+      <p class="shipping-meter-text" id="shipping-meter-text">Add $150.00 more for Free Express Shipping</p>
+      <div class="shipping-track">
+        <div class="shipping-fill" id="shipping-fill"></div>
+      </div>
+    </div>
+
+    <div class="cart-items-body" id="cart-items-body"></div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-coupon-vault">
+        <div class="coupon-vault-header">
+          <h3 class="coupon-vault-title">Available Coupons</h3>
+          <button type="button" class="coupon-clear-btn" id="coupon-clear-btn" hidden>Remove Active</button>
+        </div>
+        <div class="saved-coupons" id="saved-coupons" aria-label="Available coupons"></div>
+        <form class="cart-coupon-form" id="cart-coupon-form">
+          <label class="visually-hidden" for="cart-coupon-input">Enter coupon code</label>
+          <input class="cart-coupon-input" id="cart-coupon-input" type="text" placeholder="Enter coupon code" autocomplete="off">
+          <button class="cart-coupon-apply" type="submit">Apply</button>
+        </form>
+        <p class="coupon-feedback" id="coupon-feedback" aria-live="polite"></p>
+      </div>
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">$0.00</strong>
+      </div>
+      <div class="cart-summary-row cart-discount-row" id="cart-discount-row">
+        <span id="cart-discount-label">Savings</span>
+        <strong id="cart-discount-value">$0.00</strong>
+      </div>
+      <div class="cart-summary-row cart-summary-muted">
+        <span>Shipping</span>
+        <span id="cart-shipping-label">Calculated at checkout</span>
+      </div>
+      <div class="cart-summary-row cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0.00</strong>
+      </div>
+      <button type="button" class="btn-crimson btn-full" id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="account-modal" role="dialog" aria-modal="true" aria-labelledby="account-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-compact">
+      <button type="button" class="modal-close-btn" id="account-close-btn" aria-label="Close account modal">&times;</button>
+      <span class="section-eyebrow">VELORA ID</span>
+      <h2 class="qv-title" id="account-modal-title">Member &amp; Concierge Access</h2>
+      <p class="account-copy">Sign in to manage saved drops, track serialized dispatches, or message a VELORA specialist.</p>
+      <form class="account-form" id="account-form">
+        <label for="account-email" class="field-label">Email</label>
+        <input type="email" id="account-email" class="field-input" placeholder="alex@velora.studio" required>
+        <label for="account-order" class="field-label">Order ID (Optional)</label>
+        <input type="text" id="account-order" class="field-input" placeholder="VLR-84920">
+        <button type="submit" class="btn-crimson btn-full">Continue</button>
+      </form>
+      <p class="account-feedback" id="account-feedback" aria-live="polite"></p>
+      <a href="wishlist-account.html" class="qv-detail-link">Open Wishlist &amp; Orders Portal &rarr;</a>
+    </div>
+  </div>
+
+  <button type="button" class="floating-spin-trigger" data-open-wheel aria-label="Spin the Wheel and Win a Reward">
+    <img src="images/spin-wheel-badge.png" alt="Spin the Wheel" class="floating-spin-img" width="76" height="76">
+    <span class="floating-spin-pill">SPIN</span>
+  </button>
+
+  <section class="reward-backdrop" id="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-title" hidden>
+    <div class="welcome-card">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close welcome message">&times;</button>
+      <div class="welcome-art" aria-hidden="true">
+        <img src="images/spin-wheel-banner.png" alt="" class="welcome-banner-img" width="400" height="480">
+      </div>
+      <div class="welcome-copy">
+        <span class="section-eyebrow">A NOTE FROM THE VELORA ATELIER</span>
+        <h2 id="welcome-title">Welcome to VELORA — Crafted for Your Everyday</h2>
+        <p>We're glad you're here. Find considered pieces for everyday rituals, made to be kept close and worn often.</p>
+        <div class="welcome-coupon-pill"><span>FIRST VISIT GIFT</span><strong>WELCOME15</strong><b>15% OFF</b></div>
+        <button type="button" class="btn-crimson btn-full" id="welcome-copy-apply">Copy &amp; Apply to Cart</button>
+        <button type="button" class="welcome-spin-link" id="welcome-spin-btn">
+          <img src="images/spin-wheel-badge.png" alt="" class="spin-trigger-icon" width="20" height="20">
+          <span>Spin for Bonus Reward</span>
+        </button>
+        <button type="button" class="welcome-explore-btn" id="welcome-explore-btn">Start Exploring</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="reward-backdrop" id="wheel-modal" role="dialog" aria-modal="true" aria-labelledby="wheel-title" hidden>
+    <div class="reward-dialog wheel-dialog">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close Spin and Win">&times;</button>
+      <div class="wheel-confetti" id="wheel-confetti" aria-hidden="true"></div>
+
+      <div class="wheel-step wheel-step-spin" id="wheel-step-spin">
+        <span class="section-eyebrow">A LITTLE EXTRA, JUST FOR YOU</span>
+        <h2 id="wheel-title">Spin the Wheel &amp; Unlock Your Reward!</h2>
+        <p class="reward-dialog-copy">Tap the center button to spin for an instant storewide coupon code.</p>
+        <div class="wheel-stage">
+          <span class="wheel-pointer" aria-hidden="true"></span>
+          <div class="prize-wheel" id="prize-wheel" role="img" aria-label="Eight-slice coupon prize wheel">
+            <span class="wheel-segment-label" style="--slice-angle: 22.5deg">10% OFF</span>
+            <span class="wheel-segment-label" style="--slice-angle: 67.5deg">FREE SHIP</span>
+            <span class="wheel-segment-label" style="--slice-angle: 112.5deg">25% OFF</span>
+            <span class="wheel-segment-label" style="--slice-angle: 157.5deg">$20 CREDIT</span>
+            <span class="wheel-segment-label" style="--slice-angle: 202.5deg">15% OFF</span>
+            <span class="wheel-segment-label" style="--slice-angle: 247.5deg">MYSTERY GIFT</span>
+            <span class="wheel-segment-label" style="--slice-angle: 292.5deg">30% VIP</span>
+            <span class="wheel-segment-label" style="--slice-angle: 337.5deg">RETURNS+</span>
+          </div>
+          <button type="button" class="wheel-center-spin" id="wheel-spin-btn">SPIN NOW</button>
+        </div>
+      </div>
+
+      <div class="wheel-step wheel-step-win" id="wheel-step-win" aria-live="polite" hidden>
+        <img src="images/coupon-gift-box.png" alt="Reward Unlocked" class="wheel-win-gift-img" width="96" height="96">
+        <p class="wheel-result-label">REWARD UNLOCKED</p>
+        <h2 class="wheel-win-title">Congratulations! &#127881;</h2>
+        <p class="wheel-win-subtitle" id="wheel-result-title">You unlocked 25% OFF Crimson &amp; Signature Drops!</p>
+        <div class="wheel-coupon-ticket">
+          <span class="wheel-ticket-label">YOUR EXCLUSIVE CODE</span>
+          <code id="wheel-result-code">CRIMSON25</code>
+        </div>
+        <div class="wheel-win-actions">
+          <button type="button" class="btn-outline-dark" id="wheel-copy-btn">Copy Code</button>
+          <button type="button" class="btn-crimson" id="wheel-apply-shop-btn">Apply Coupon &amp; Shop Now</button>
+        </div>
+        <button type="button" class="wheel-spin-again-btn" id="wheel-spin-again-btn">Spin the Wheel Again</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="reward-backdrop" id="exit-thanks-modal" role="dialog" aria-modal="true" aria-labelledby="exit-thanks-title" hidden>
+    <div class="reward-dialog exit-thanks-dialog">
+      <button type="button" class="reward-close-btn" data-close-reward aria-label="Close thank-you message">&times;</button>
+      <span class="section-eyebrow">UNTIL NEXT TIME</span>
+      <h2 id="exit-thanks-title">Thank You for Visiting Us Today</h2>
+      <p class="reward-dialog-copy">Thanks for exploring the collection. Your unlocked reward will be here when you're ready.</p>
+      <div class="exit-coupon-reminder" id="exit-coupon-reminder">Your saved reward: <strong id="exit-coupon-code">WELCOME15</strong></div>
+      <fieldset class="visit-rating">
+        <legend>How was your visit?</legend>
+        <div class="visit-rating-options">
+          <button type="button" data-exit-rating="Loved It">Loved It</button>
+          <button type="button" data-exit-rating="Great Designs">Great Designs</button>
+          <button type="button" data-exit-rating="Will Return">Will Return</button>
+        </div>
+      </fieldset>
+      <p class="exit-rating-feedback" id="exit-rating-feedback" aria-live="polite"></p>
+      <button type="button" class="btn-crimson btn-full" id="exit-continue-btn">Continue Shopping</button>
+    </div>
+  </section>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/app.js" defer></script>
+  <script src="js/inner-pages.js" defer></script>
+</body>
+</html>
