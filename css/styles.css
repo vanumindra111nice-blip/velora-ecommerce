@@ -3031,15 +3031,21 @@ a {
   right: 12px;
   bottom: 12px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px 10px;
   padding: 12px;
   border: 1px solid rgba(255, 255, 255, 0.62);
   border-radius: 12px;
   background: rgba(30, 27, 75, 0.82);
   color: #FFFFFF;
   backdrop-filter: blur(12px);
+}
+
+.offer-deal-bar > div {
+  min-width: 0;
+  flex: 1 1 120px;
 }
 
 .offer-deal-bar h3 {
@@ -3051,6 +3057,7 @@ a {
 .offer-prices {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 7px;
 }
 
@@ -5642,6 +5649,23 @@ a {
 @media (max-width: 991px) {
   .offers-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .offer-deal-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .offer-deal-bar > div {
+    flex: none;
+  }
+
+  .offer-claim-btn {
+    width: 100%;
+    text-align: center;
   }
 }
 
@@ -5660,18 +5684,31 @@ a {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 580px) {
   .offers-grid {
     grid-template-columns: 1fr;
   }
 
+  .offer-deal-bar {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px;
+  }
+
+  .offer-deal-bar > div {
+    flex: 1 1 140px;
+  }
+
+  .offer-claim-btn {
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
   .deal-countdown {
     width: 100%;
     justify-content: center;
-  }
-
-  .offer-deal-bar {
-    align-items: flex-end;
   }
 }
 
@@ -6311,8 +6348,8 @@ a {
 }
 
 .concierge-search-wrap {
-  flex: 1 1 210px;
-  max-width: 260px;
+  flex: 1 1 240px;
+  max-width: 300px;
   margin-top: 0;
 }
 
@@ -6501,19 +6538,32 @@ a {
     padding: 26px;
   }
 
+  .concierge-search-wrap {
+    max-width: 100%;
+  }
+
   .concierge-rail-split {
     grid-template-columns: 1fr;
   }
 
   .concierge-vertical-rail {
-    flex-direction: row;
-    overflow-x: auto;
-    padding-bottom: 6px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    overflow-x: visible;
+    padding-bottom: 0;
   }
 
   .concierge-vertical-rail .concierge-question {
-    flex: 0 0 auto;
-    white-space: nowrap;
+    width: 100%;
+    min-width: 0;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 540px) {
+  .concierge-vertical-rail {
+    grid-template-columns: 1fr;
   }
 }
 
