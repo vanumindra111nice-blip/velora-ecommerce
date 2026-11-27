@@ -2671,6 +2671,43 @@
   }
 
   function initCatalogEvents() {
+    const mobileNav = el.mobileDrawer ? el.mobileDrawer.querySelector(".mobile-nav") : null;
+    if (mobileNav && !mobileNav.querySelector(".mobile-search-form")) {
+      const mobileSearchForm = document.createElement("form");
+      mobileSearchForm.className = "mobile-search-form";
+      mobileSearchForm.setAttribute("role", "search");
+      mobileSearchForm.innerHTML = `
+        <label for="mobile-search-input" class="visually-hidden">Search products</label>
+        <input type="search" id="mobile-search-input" class="mobile-search-input" placeholder="Search footwear, watches, audio..." autocomplete="off">
+        <button type="submit" class="mobile-search-submit" aria-label="Submit search">Go</button>
+      `;
+      mobileNav.prepend(mobileSearchForm);
+      const mobileSearchInput = mobileSearchForm.querySelector(".mobile-search-input");
+      if (mobileSearchInput && el.searchInput) {
+        mobileSearchInput.value = el.searchInput.value || "";
+        mobileSearchInput.addEventListener("input", () => {
+          el.searchInput.value = mobileSearchInput.value;
+          state.searchQuery = mobileSearchInput.value;
+          if (el.searchClearBtn) el.searchClearBtn.hidden = state.searchQuery.length === 0;
+          if (el.productGrid) renderCatalog();
+        });
+      }
+      mobileSearchForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const query = mobileSearchInput ? mobileSearchInput.value.trim() : "";
+        if (el.searchInput) el.searchInput.value = query;
+        closeMobileDrawer();
+        if (el.productGrid) {
+          state.searchQuery = query;
+          renderCatalog();
+          const catalogSection = document.getElementById("catalog-section");
+          if (catalogSection) catalogSection.scrollIntoView({ behavior: "smooth" });
+        } else {
+          window.location.href = query ? `shop.html?q=${encodeURIComponent(query)}` : "shop.html";
+        }
+      });
+    }
+
     if (el.searchInput && el.searchClearBtn) {
       el.searchInput.addEventListener("input", () => {
         state.searchQuery = el.searchInput.value;
